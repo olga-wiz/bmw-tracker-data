@@ -100,6 +100,7 @@ body{margin:0}
     <h2>Track Record der Tagesableitungen</h2>
     <div class="scale" id="scale"></div>
     <div class="ranges" id="ranges"><button type="button" data-r="14">2W</button><button type="button" data-r="30">1M</button><button type="button" data-r="91">3M</button><button type="button" data-r="365">1J</button><button type="button" data-r="data">Alles</button></div>
+    <div id="kurs" hidden><div id="kurshead" class="note" style="margin:8px 0 2px"></div><div id="kurssvg"></div><div class="note" style="margin:6px 0 2px">News-Stimmungsindex</div></div>
     <div class="hist" id="hist"></div>
     <div id="histdetail" style="margin-top:10px" aria-live="polite"></div>
     <p class="note">Hohle Punkte = rückwirkend am 3.12.2026 recherchiert und eingestuft (1.10.–25.11.; für 17.–25.11. hatte die laufende Ableitung keine belastbaren Quellen), volle Punkte = laufende Tageswerte. Unterbrochene Linie = noch keine Daten. Trackpad: zwei Finger hoch/runter oder Pinch zoomt, seitlich verschiebt, Klicken und Ziehen wählt einen Zeitraum, Doppelklick setzt zurück. Linie = Stimmungsindex (0–100) nach RSI-Optik: Mittel der letzten bis zu 5 Einstufungen, 50 = neutral, ab 70 deutlich positiv, bis 30 deutlich negativ. Kein RSI im finanzmathematischen Sinn. Punktfarbe = Einstufung des Tages, × = keine belastbaren Quellen. Einträge bis 3.12.2026 wurden nachträglich aus dem Text eingestuft.</p>
@@ -337,7 +338,31 @@ function syncDaily(){
   window.addEventListener('resize',function(){renderHist()});
 })();
 var CL={'-2':['stark negativ','#8e1b14'],'-1':['negativ','#e0675c'],'0':['neutral','#8a97a3'],'1':['positiv','#52b788'],'2':['stark positiv','#0b6b45']};
-var histData=null,histSel=null;
+var histData=null,histSel=null,kurs=null;
+// Kursverlauf mit derselben Zeitachse wie der Stimmungsindex; bleibt verborgen, solange prices.json fehlt
+function renderKurs(W,L,pw,x){
+  var wrap=document.getElementById('kurs');
+  if(!kurs){wrap.hidden=true;return}
+  wrap.hidden=false;
+  var H=170,top=8,ph=154;
+  var all=kurs.series.map(function(p){return {d:p.date,v:p.close,x:x(ts(p.date)+DAY/2)}});
+  var vis=all.filter(function(p){return p.x>=L&&p.x<=L+pw});
+  var lo=Infinity,hi=-Infinity;(vis.length?vis:all).forEach(function(p){lo=Math.min(lo,p.v);hi=Math.max(hi,p.v)});
+  var pad=(hi-lo)*.08||1;lo-=pad;hi+=pad;
+  function y(v){return top+(hi-v)/(hi-lo)*ph}
+  var g='';[0,.5,1].forEach(function(f){var v=lo+(hi-lo)*(.05+.9*f);g+='<line x1="'+L+'" x2="'+(L+pw)+'" y1="'+y(v)+'" y2="'+y(v)+'" stroke="var(--muted)" opacity=".25"/><text font-size="11" fill="var(--muted)" x="'+(L+pw+5)+'" y="'+(y(v)+4)+'">'+v.toFixed(0)+'</text>'});
+  var plot='<polyline fill="none" stroke="var(--eu)" stroke-width="2" stroke-linejoin="round" points="'+all.map(function(p){return p.x+','+y(p.v)}).join(' ')+'"/>';
+  all.forEach(function(p){if(p.d===histSel)plot+='<line x1="'+p.x+'" x2="'+p.x+'" y1="'+top+'" y2="'+(top+ph)+'" stroke="var(--ink)" opacity=".4"/><circle cx="'+p.x+'" cy="'+y(p.v)+'" r="4" fill="var(--eu)"/>'});
+  document.getElementById('kurssvg').innerHTML='<svg width="'+W+'" height="'+H+'" role="img" aria-label="BMW Aktienkurs im Zeitverlauf"><defs><clipPath id="kc"><rect x="'+L+'" y="0" width="'+pw+'" height="'+H+'"/></clipPath></defs>'+g+'<g clip-path="url(#kc)">'+plot+'</g></svg>';
+  function eur(v){return v.toLocaleString('de-DE',{minimumFractionDigits:2,maximumFractionDigits:2})+' €'}
+  var sel=all.filter(function(p){return p.d===histSel})[0];
+  document.getElementById('kurshead').textContent='BMW Stammaktie (Xetra): '+eur(kurs.price)+' · Stand '+new Date(kurs.priceTime*1000).toLocaleString('de-DE',{dateStyle:'short',timeStyle:'short'})+' (verzögert, Quelle: '+kurs.source+')'+(sel?' · Schluss am '+dm(sel.d)+': '+eur(sel.v):'');
+}
+function syncKurs(){
+  fetch('https://raw.githubusercontent.com/olga-wiz/bmw-tracker-data/kurs-data/prices.json?t='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(k){
+    if(k&&k.series&&k.series.length){kurs=k;renderHist()}
+  }).catch(function(){});
+}
 document.getElementById('scale').innerHTML=['-2','-1','0','1','2'].map(function(k){return '<span><i style="background:'+CL[k][1]+'"></i>'+CL[k][0]+'</span>'}).join('');
 function dm(s){return s.slice(8,10)+'.'+s.slice(5,7)+'.'}
 var DAY=86400000,H0=Date.UTC(2020,0,1),view=null,geo=null;
@@ -367,6 +392,7 @@ function renderHist(){
     var c=e['class'];if(c==null||!CL[c])return null;
     if(wt!=null&&ts(e.date)-wt>7*DAY&&e.date<'2026-11-27')win=[];wt=ts(e.date);win.push(c);if(win.length>5)win.shift();
     var v=50+25*win.reduce(function(a,b){return a+b},0)/win.length;pts.push([x(ts(e.date)+DAY/2),y(v)]);return v});
+  renderKurs(W,L,pw,x);
   var g='<rect x="'+L+'" y="'+y(70)+'" width="'+pw+'" height="'+(y(30)-y(70))+'" fill="#7e57c2" opacity=".10"/>';
   [100,70,50,30,0].forEach(function(v){g+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y(v)+'" y2="'+y(v)+'" stroke="var(--muted)" opacity="'+(v===70||v===30?'.9':'.25')+'"'+(v===70||v===30?' stroke-dasharray="4 4"':'')+'/><text x="'+(W-R+5)+'" y="'+(y(v)+4)+'">'+v+'</text>'});
   var plot='',segs=[],prev=null;
@@ -409,6 +435,7 @@ function syncHist(){
   }).catch(function(){});
 }
 syncHist();setInterval(syncHist,1800000);
+syncKurs();setInterval(syncKurs,300000);
 try{var cd=JSON.parse(localStorage.getItem(CK)||'null');if(cd)applyRemote(cd)}catch(e){}
 sync();syncDaily();setInterval(function(){sync();syncDaily()},1800000);
 document.addEventListener('visibilitychange',function(){if(!document.hidden)sync()});
