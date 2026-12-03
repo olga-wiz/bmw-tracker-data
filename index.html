@@ -96,6 +96,14 @@ body{margin:0}
     <p class="note">Die Ableitung wird bei jedem Laden aus den aktuellen Datenzeilen neu berechnet – sie ist eine regelbasierte Auswertung, keine Anlageempfehlung.</p>
   </section>
 
+  <section class="panel" id="intrapanel" hidden>
+    <h2>BMW Aktie · 5-Minuten-Kerzen</h2>
+    <div class="note" id="intrahead" style="margin:0 0 2px"></div>
+    <div class="note" id="intraohlc" style="margin:0 0 6px"></div>
+    <div id="intra" style="touch-action:pan-y;cursor:crosshair;user-select:none"></div>
+    <p class="note">Letzte 5 Handelstage. Kein Echtzeitkurs: Datenquelle und Abruf sind verzögert. Zwei Finger oder Pinch zoomt, Ziehen verschiebt, Doppelklick springt zum aktuellen Stand.</p>
+  </section>
+
   <section class="panel">
     <h2>Track Record der Tagesableitungen</h2>
     <div class="scale" id="scale"></div>
@@ -344,23 +352,85 @@ function renderKurs(W,L,pw,x){
   var wrap=document.getElementById('kurs');
   if(!kurs){wrap.hidden=true;return}
   wrap.hidden=false;
-  var H=170,top=8,ph=154;
-  var all=kurs.series.map(function(p){return {d:p.date,v:p.close,x:x(ts(p.date)+DAY/2)}});
-  var vis=all.filter(function(p){return p.x>=L&&p.x<=L+pw});
-  var lo=Infinity,hi=-Infinity;(vis.length?vis:all).forEach(function(p){lo=Math.min(lo,p.v);hi=Math.max(hi,p.v)});
-  var pad=(hi-lo)*.08||1;lo-=pad;hi+=pad;
+  var H=210,top=8,ph=140,vt=158,vh=48;
+  var all=kurs.series.map(function(p){return {d:p.date,o:p.open,h:p.high,l:p.low,v:p.close,vol:p.volume||0,x:x(ts(p.date)+DAY/2)}});
+  var vis=all.filter(function(p){return p.x>=L&&p.x<=L+pw});if(!vis.length)vis=all;
+  var lo=Infinity,hi=-Infinity,mv=1;vis.forEach(function(p){lo=Math.min(lo,p.l!=null?p.l:p.v);hi=Math.max(hi,p.h!=null?p.h:p.v);mv=Math.max(mv,p.vol)});
+  var pad=(hi-lo)*.06||1;lo-=pad;hi+=pad;
   function y(v){return top+(hi-v)/(hi-lo)*ph}
   var g='';[0,.5,1].forEach(function(f){var v=lo+(hi-lo)*(.05+.9*f);g+='<line x1="'+L+'" x2="'+(L+pw)+'" y1="'+y(v)+'" y2="'+y(v)+'" stroke="var(--muted)" opacity=".25"/><text font-size="11" fill="var(--muted)" x="'+(L+pw+5)+'" y="'+(y(v)+4)+'">'+v.toFixed(0)+'</text>'});
-  var plot='<polyline fill="none" stroke="var(--eu)" stroke-width="2" stroke-linejoin="round" points="'+all.map(function(p){return p.x+','+y(p.v)}).join(' ')+'"/>';
-  all.forEach(function(p){if(p.d===histSel)plot+='<line x1="'+p.x+'" x2="'+p.x+'" y1="'+top+'" y2="'+(top+ph)+'" stroke="var(--ink)" opacity=".4"/><circle cx="'+p.x+'" cy="'+y(p.v)+'" r="4" fill="var(--eu)"/>'});
-  document.getElementById('kurssvg').innerHTML='<svg width="'+W+'" height="'+H+'" role="img" aria-label="BMW Aktienkurs im Zeitverlauf"><defs><clipPath id="kc"><rect x="'+L+'" y="0" width="'+pw+'" height="'+H+'"/></clipPath></defs>'+g+'<g clip-path="url(#kc)">'+plot+'</g></svg>';
+  var bw=Math.max(1,(x(view[0]+DAY)-x(view[0]))*.65),plot='';
+  all.forEach(function(p){
+    if(p.d===histSel)plot+='<line x1="'+p.x+'" x2="'+p.x+'" y1="'+top+'" y2="'+(vt+vh)+'" stroke="var(--ink)" opacity=".4"/>';
+    plot+=candle(p.x,bw,y,p.o,p.h,p.l,p.v)+'<rect x="'+(p.x-bw/2)+'" y="'+(vt+vh-p.vol/mv*vh)+'" width="'+bw+'" height="'+(p.vol/mv*vh)+'" fill="'+(p.v>=p.o?UP:DOWN)+'" opacity=".45"/>';
+  });
+  g+='<text font-size="11" fill="var(--muted)" x="'+(L+2)+'" y="'+(vt+8)+'">Volumen</text>';
+  document.getElementById('kurssvg').innerHTML='<svg width="'+W+'" height="'+H+'" role="img" aria-label="BMW Tageskerzen mit Volumen"><defs><clipPath id="kc"><rect x="'+L+'" y="0" width="'+pw+'" height="'+H+'"/></clipPath></defs>'+g+'<g clip-path="url(#kc)">'+plot+'</g></svg>';
   function eur(v){return v.toLocaleString('de-DE',{minimumFractionDigits:2,maximumFractionDigits:2})+' €'}
   var sel=all.filter(function(p){return p.d===histSel})[0];
-  document.getElementById('kurshead').textContent='BMW Stammaktie (Xetra): '+eur(kurs.price)+' · Stand '+new Date(kurs.priceTime*1000).toLocaleString('de-DE',{dateStyle:'short',timeStyle:'short'})+' (verzögert, Quelle: '+kurs.source+')'+(sel?' · Schluss am '+dm(sel.d)+': '+eur(sel.v):'');
+  document.getElementById('kurshead').textContent='BMW Tageskerzen (Xetra)'+(sel?' · '+dm(sel.d)+': Eröffnung '+eur(sel.o)+', Hoch '+eur(sel.h)+', Tief '+eur(sel.l)+', Schluss '+eur(sel.v)+', Volumen '+sel.vol.toLocaleString('de-DE'):'');
 }
+// 5-Minuten-Kerzen mit Volumen (eigene Zeitachse ohne Nacht- und Wochenendlücken)
+var UP='#2f9e6e',DOWN='#e0675c',iv={n:102,end:null,hover:null},igeo=null;
+function candle(cx,bw,y,o,h,l,c){
+  if(o==null)return '';var col=c>=o?UP:DOWN;
+  return '<line x1="'+cx+'" x2="'+cx+'" y1="'+y(h)+'" y2="'+y(l)+'" stroke="'+col+'"/><rect x="'+(cx-bw/2)+'" y="'+y(Math.max(o,c))+'" width="'+bw+'" height="'+Math.max(1,Math.abs(y(o)-y(c)))+'" fill="'+col+'"/>';
+}
+function berlin(t,o){return new Date(t*1000).toLocaleString('de-DE',Object.assign({timeZone:'Europe/Berlin'},o))}
+function hm(t){return berlin(t,{hour:'2-digit',minute:'2-digit'})}
+function tg(t){return berlin(t,{day:'2-digit',month:'2-digit'})}
+function renderIntra(){
+  var wrap=document.getElementById('intrapanel'),d=kurs&&kurs.intraday;
+  if(!d||!d.length){wrap.hidden=true;return}
+  wrap.hidden=false;
+  var box=document.getElementById('intra'),N=d.length,n=Math.round(Math.max(Math.min(24,N),Math.min(iv.n,N))),end=iv.end==null?N:Math.round(Math.max(n,Math.min(iv.end,N)));
+  var part=d.slice(end-n,end),W=Math.max(280,box.clientWidth),H=320,L=4,R=44,pw=W-L-R,top=8,ph=200,vt=226,vh=68,cw=pw/n;
+  igeo={L:L,cw:cw,n:n,end:end,N:N};
+  var lo=Infinity,hi=-Infinity,mv=1;part.forEach(function(k){hi=Math.max(hi,k[2]);lo=Math.min(lo,k[3]);mv=Math.max(mv,k[5])});
+  var pad=(hi-lo)*.06||.5;lo-=pad;hi+=pad;
+  function y(v){return top+(hi-v)/(hi-lo)*ph}
+  function t(x,yy,s,a){return '<text font-size="11" fill="var(--muted)" text-anchor="'+(a||'start')+'" x="'+x+'" y="'+yy+'">'+s+'</text>'}
+  var g='',plot='';
+  [0,.25,.5,.75,1].forEach(function(f){var v=lo+(hi-lo)*(.03+.94*f);g+='<line x1="'+L+'" x2="'+(L+pw)+'" y1="'+y(v)+'" y2="'+y(v)+'" stroke="var(--muted)" opacity=".2"/>'+t(L+pw+5,y(v)+4,v.toFixed(2))});
+  var step=Math.max(1,Math.ceil(70/cw));
+  part.forEach(function(k,i){
+    var cx=L+(i+.5)*cw,bw=Math.max(1,cw*.7),neu=i>0&&tg(k[0])!==tg(part[i-1][0]);
+    if(neu)g+='<line x1="'+(cx-cw/2)+'" x2="'+(cx-cw/2)+'" y1="'+top+'" y2="'+(vt+vh)+'" stroke="var(--muted)" stroke-dasharray="3 3" opacity=".7"/>';
+    if(i%step===Math.floor(step/2)&&cx>L+20&&cx<L+pw-20)g+=t(cx,H-8,n>130?tg(k[0])+' '+hm(k[0]):hm(k[0]),'middle');
+    plot+=candle(cx,bw,y,k[1],k[2],k[3],k[4])+'<rect x="'+(cx-bw/2)+'" y="'+(vt+vh-k[5]/mv*vh)+'" width="'+bw+'" height="'+(k[5]/mv*vh)+'" fill="'+(k[4]>=k[1]?UP:DOWN)+'" opacity=".45"/>';
+    if(iv.hover===end-n+i)plot+='<line x1="'+cx+'" x2="'+cx+'" y1="'+top+'" y2="'+(vt+vh)+'" stroke="var(--ink)" opacity=".35"/>';
+  });
+  g+=t(L+2,vt+8,'Volumen')+t(L+pw+5,vt+8,mv>=1000?Math.round(mv/1000)+' Tsd.':mv);
+  box.innerHTML='<svg width="'+W+'" height="'+H+'" role="img" aria-label="BMW 5-Minuten-Kerzen mit Volumen">'+g+plot+'</svg>';
+  var k=d[iv.hover!=null&&d[iv.hover]?iv.hover:end-1],alter=Math.max(0,Math.round((Date.now()/1000-d[N-1][0])/60));
+  function f(v){return v.toFixed(2).replace('.',',')}
+  document.getElementById('intrahead').textContent='BMW '+f(kurs.price)+' € · letzte Kerze '+tg(d[N-1][0])+' '+hm(d[N-1][0])+' (vor '+(alter<120?alter+' min':Math.round(alter/60)+' h')+', verzögert, Quelle: '+kurs.source+')';
+  document.getElementById('intraohlc').textContent=tg(k[0])+' '+hm(k[0])+' · O '+f(k[1])+' · H '+f(k[2])+' · T '+f(k[3])+' · S '+f(k[4])+' · Vol. '+k[5].toLocaleString('de-DE');
+}
+(function(){
+  var box=document.getElementById('intra'),drag=null;
+  function pos(ev){return (ev.clientX-box.getBoundingClientRect().left-igeo.L)/igeo.cw}
+  box.addEventListener('wheel',function(ev){
+    if(!igeo)return;ev.preventDefault();
+    if(!ev.ctrlKey&&Math.abs(ev.deltaX)>Math.abs(ev.deltaY)){iv.end=igeo.end+Math.sign(ev.deltaX)*Math.max(1,Math.round(Math.abs(ev.deltaX)/igeo.cw))}
+    else{iv.n=Math.max(24,Math.min(igeo.N,igeo.n*Math.exp(Math.max(-50,Math.min(50,ev.deltaY))*(ev.ctrlKey?.01:.004))));iv.end=iv.end==null?null:igeo.end}
+    if(iv.end!=null&&iv.end>=igeo.N)iv.end=null;renderIntra();
+  },{passive:false});
+  box.addEventListener('pointerdown',function(ev){if(!igeo||ev.button)return;drag={x:ev.clientX,end:igeo.end};box.setPointerCapture(ev.pointerId)});
+  box.addEventListener('pointermove',function(ev){
+    if(!igeo)return;
+    if(drag){var e=Math.max(igeo.n,drag.end-Math.round((ev.clientX-drag.x)/igeo.cw));iv.end=e>=igeo.N?null:e}
+    var i=Math.floor(pos(ev));iv.hover=i>=0&&i<igeo.n?igeo.end-igeo.n+i:null;renderIntra();
+  });
+  box.addEventListener('pointerup',function(){drag=null});
+  box.addEventListener('pointercancel',function(){drag=null});
+  box.addEventListener('pointerleave',function(){iv.hover=null;renderIntra()});
+  box.addEventListener('dblclick',function(){iv.n=102;iv.end=null;renderIntra()});
+  window.addEventListener('resize',renderIntra);
+})();
 function syncKurs(){
   fetch('https://raw.githubusercontent.com/olga-wiz/bmw-tracker-data/kurs-data/prices.json?t='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(k){
-    if(k&&k.series&&k.series.length){kurs=k;renderHist()}
+    if(k&&k.series&&k.series.length){kurs=k;renderHist();renderIntra()}
   }).catch(function(){});
 }
 document.getElementById('scale').innerHTML=['-2','-1','0','1','2'].map(function(k){return '<span><i style="background:'+CL[k][1]+'"></i>'+CL[k][0]+'</span>'}).join('');
@@ -435,7 +505,7 @@ function syncHist(){
   }).catch(function(){});
 }
 syncHist();setInterval(syncHist,1800000);
-syncKurs();setInterval(syncKurs,300000);
+syncKurs();setInterval(syncKurs,60000);
 try{var cd=JSON.parse(localStorage.getItem(CK)||'null');if(cd)applyRemote(cd)}catch(e){}
 sync();syncDaily();setInterval(function(){sync();syncDaily()},1800000);
 document.addEventListener('visibilitychange',function(){if(!document.hidden)sync()});
