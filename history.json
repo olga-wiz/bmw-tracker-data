@@ -1,0 +1,184 @@
+[
+ {
+  "date": "2026-11-17",
+  "status": "keine_belastbaren_quellen",
+  "note": "Geprüft wurden Suchen zu BMW/Zöllen/China, EZB/Inflation/Ölpreis und chinesischen Konjunkturdaten. Die Treffer stammten überwiegend von 2025 oder aus nicht zugelassenen Quellen (Aggregatoren, FX-Blogs); es wurde keine aktuelle Primärquelle von heute oder den letzten 1–2 Tagen abgerufen, daher keine Ableitung.",
+  "sources": [],
+  "class": null
+ },
+ {
+  "date": "2026-11-18",
+  "status": "keine_belastbaren_quellen",
+  "note": "Geprüft wurden BMW-Nachrichten, Euroraum-Inflation/EZB und China-Autoabsatz/EU-Zölle. Abrufbar war nur die BMW-Pressemitteilung vom 4. November (zu alt); die Quellen von heute (Reuters Breakingviews) und CNBC waren nicht abrufbar, übrige Treffer waren Aggregatoren oder ohne verifizierbares Datum – daher keine Ableitung.",
+  "sources": [],
+  "class": null
+ },
+ {
+  "date": "2026-11-19",
+  "status": "keine_belastbaren_quellen",
+  "note": "Geprüft wurden BMW-Nachrichten, EZB/Euroraum-Inflation, China-Autoabsatz/EU-Handel sowie US-Zölle/Fed/Ölpreis. Die Suchtreffer waren überwiegend Aggregatoren, ältere Artikel (Oktober 2026 oder früher) oder ohne verifizierbares Datum von heute/gestern; Primärquellen konnten nicht abgerufen werden – daher keine Ableitung.",
+  "sources": [],
+  "class": null
+ },
+ {
+  "date": "2026-11-20",
+  "status": "keine_belastbaren_quellen",
+  "note": "Geprüft wurden Weltwirtschaft/Märkte, EZB/Zinsen, China-Autos/Zölle und BMW-Meldungen. Bloomberg und CNBC waren nicht abrufbar, offizielle Seiten (EZB, BMW Press Club, Destatis) wurden blockiert, die einzige lesbare Meldung von heute (BMWBLOG zu US-Zöllen) ist keine zugelassene Quelle; Reuters-Texte waren älter als 1–2 Tage.",
+  "sources": [],
+  "class": null
+ },
+ {
+  "date": "2026-11-23",
+  "status": "keine_belastbaren_quellen",
+  "note": "Geprüft wurden Suchen zu BMW/Zöllen/China, EZB/Euroraum und US-China-Handel/Seltene Erden. Die Treffer waren überwiegend ältere Berichte (u. a. 09.11.2026 und 2025) oder Übersichtsseiten ohne abrufbaren Inhalt von heute; eine belastbare, tagesaktuelle Ableitung aus mindestens 2 zugelassenen Quellen war nicht möglich.",
+  "sources": [],
+  "class": null
+ },
+ {
+  "date": "2026-11-24",
+  "status": "keine_belastbaren_quellen",
+  "note": "Geprüft wurden Suchen zu BMW/Zöllen/China, EZB/Euroraum-Inflation und US-China-Handel. Die Treffer stammten überwiegend von Aggregatoren oder waren älter, und der Abruf der Primärquellen (Eurostat, EZB) war in diesem Lauf nicht möglich; eine belastbare Ableitung aus mindestens 2 zugelassenen Quellen war daher nicht möglich.",
+  "sources": [],
+  "class": null
+ },
+ {
+  "date": "2026-11-25",
+  "status": "keine_belastbaren_quellen",
+  "note": "Geprüft wurden Suchen zu BMW/Zöllen/China, EZB/Euroraum-Inflation, US-China-Handel sowie Öl/Dollar/Fed. Die Treffer waren überwiegend älter (2018–2025) oder stammten von Aggregatoren statt aus zugelassenen Primärquellen; eine tagesaktuelle Ableitung aus mindestens 2 belastbaren Quellen war daher nicht möglich.",
+  "sources": [],
+  "class": null
+ },
+ {
+  "date": "2026-11-26",
+  "status": "ok",
+  "bullets": [
+   "US-PCE-Inflation lag im Oktober bei 3,8 % zum Vorjahr, ohne Energie und Nahrungsmittel bei 3,3 % (BEA, 25.11.).",
+   "Die realen US-Konsumausgaben stagnierten im Oktober (−5,8 Mrd. $, weniger als 0,1 %).",
+   "EU-Pkw-Neuzulassungen stiegen im Oktober um 2,6 % auf 939.447, der BEV-Anteil liegt Jan.–Okt. bei 23,4 % (ACEA).",
+   "BMW Group legte in der EU im Oktober um 4,1 % auf 69.311 Einheiten zu (Anteil 7,4 %), MINI um 8,7 %."
+  ],
+  "implication": "Eher neutral: Solide EU-Zulassungen und leichte Anteilsgewinne stützen BMW in Europa, während hartnäckige US-Inflation bei schwachem Realkonsum das Risiko höherer Zinsen und einer schwächeren US-Nachfrage erhöht.",
+  "sources": [
+   {
+    "name": "US BEA",
+    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026"
+   },
+   {
+    "name": "ACEA",
+    "url": "https://www.acea.auto/files/Press_release_car_registrations_October_2026.pdf"
+   }
+  ],
+  "class": 0,
+  "classifiedBy": "nachträglich (Claude, 2026-12-03)"
+ },
+ {
+  "date": "2026-11-27",
+  "status": "ok",
+  "bullets": [
+   "Chinas Industriegewinne stiegen im Oktober um 20,1 % zum Vorjahr (September: +14,4 %), Januar–Oktober um 16 % (NBS, via Reuters).",
+   "Die Erholung ist laut Reuters ungleich verteilt: Gewinne in Computer-, Telekom- und Elektronikfertigung verdoppelten sich in zehn Monaten, die Möbelherstellung fiel um 52,4 %.",
+   "Brent stieg am 27.11. um 0,95 % auf 97,49 $ je Barrel nach Angriffen auf saudische Energieinfrastruktur und Tanker in der Straße von Hormus.",
+   "Am Sonntag tagt die OPEC+, Brent steuert auf den ersten Wochengewinn im November zu."
+  ],
+  "implication": "Eher leicht negativ: Chinas Gewinnplus ist elektroniklastig und kein klares Signal für die Pkw-Nachfrage, während ein Ölpreis nahe 100 $ Energie-, Logistik- und Konsumrisiken für BMW erhöht.",
+  "sources": [
+   {
+    "name": "Reuters (via WKZO)",
+    "url": "https://wkzo.com/2026/11/26/chinas-industrial-firms-post-faster-profit-growth-as-recovery-remains-uneven/"
+   },
+   {
+    "name": "The National",
+    "url": "https://www.thenationalnews.com/business/energy/2026/11/27/oil-set-to-post-weekly-gain-as-middle-east-attacks-stoke-supply-concerns/"
+   }
+  ],
+  "class": -1,
+  "classifiedBy": "nachträglich (Claude, 2026-12-03)"
+ },
+ {
+  "date": "2026-11-30",
+  "status": "ok",
+  "bullets": [
+   "Chinas offizieller Einkaufsmanagerindex (NBS) stieg im November nur um 0,1 Punkte auf 49,4 und blieb unter der Wachstumsschwelle; Neuaufträge stagnierten bei 49,4 (Xinhua).",
+   "Die Inflation in großen Bundesländern sank im November, etwa in Bayern auf 2,6 % (Oktober: 2,8 %); von Reuters befragte Ökonomen erwarten bundesweit 2,7 %.",
+   "Für den Euroraum erwartet die Reuters-Umfrage einen Inflationsrückgang auf 3,9 % (Oktober: 4,0 %).",
+   "Die OPEC+ vertagte am 30.11. die Entscheidung über neue Förderkapazitäts-Basiswerte auf spätestens 6. Juni 2027 (AFP)."
+  ],
+  "implication": "Die schwache Nachfrage in China belastet BMWs Absatz dort weiter, leicht nachlassender Preisdruck in Europa stützt Zinsumfeld und Kaufkraft, die Ölpreisunsicherheit bleibt – insgesamt neutral bis eher negativ.",
+  "sources": [
+   {
+    "name": "Xinhua (NBS-Daten)",
+    "url": "https://english.news.cn/20261130/5f3147c901934251aca69d1b2bc6f863/c.html"
+   },
+   {
+    "name": "Reuters (via KFGO)",
+    "url": "https://kfgo.com/2026/11/30/inflation-dips-in-key-german-states-in-november-pointing-to-national-fall/"
+   },
+   {
+    "name": "AFP (via Malay Mail)",
+    "url": "https://www.malaymail.com/news/money/2026/11/30/opec-defers-contentious-capacity-decision-as-oil-market-uncertainty-persists/245396"
+   }
+  ],
+  "class": -1,
+  "classifiedBy": "nachträglich (Claude, 2026-12-03)"
+ },
+ {
+  "date": "2026-12-01",
+  "status": "ok",
+  "bullets": [
+   "Der Einkaufsmanagerindex der Euroraum-Industrie stieg im November auf 53,0 (Oktober: 52,7), ein 54-Monats-Hoch; Lieferzeiten sind so lang wie seit Mai nicht (Reuters).",
+   "Für die Euroraum-Inflation im November werden laut Reuters 3,9 % erwartet; eine Reuters-Umfrage sieht im Dezember eine letzte Zinserhöhung der EZB.",
+   "Die Märkte halten eine Zinserhöhung der Fed am 9. Dezember für sicher; die 10-jährige US-Rendite stieg auf bis zu 4,98 %, der Euro notierte bei 1,0915 Dollar (Reuters).",
+   "Ford beendet bis Juni 2028 die Autoproduktion in Köln, rund 2.300 Stellen fallen weg (Handelsblatt)."
+  ],
+  "implication": "Für BMW eher neutral bis leicht negativ: Die robuste Euroraum-Industrie stützt die Nachfrage, steigende Zinsen, Lieferengpässe und Kostendruck in Europa belasten jedoch Finanzierung und Marge.",
+  "sources": [
+   {
+    "name": "Reuters (via WHTC)",
+    "url": "https://whtc.com/2026/12/01/euro-zone-manufacturing-growth-at-4-1-2-year-high-in-november-but-supply-strains-push-up-prices-pmi-shows/"
+   },
+   {
+    "name": "Reuters (via MarketScreener)",
+    "url": "https://www.marketscreener.com/news/stocks-start-december-higher-as-dollar-eases-fed-and-ai-in-focus-ce7851dfda8af621"
+   },
+   {
+    "name": "Handelsblatt",
+    "url": "https://handelsblatt.com/unternehmen/industrie/ford-autobauer-beendet-fahrzeugbau-in-koeln/100273982.html"
+   }
+  ],
+  "class": -1,
+  "classifiedBy": "nachträglich (Claude, 2026-12-03)"
+ },
+ {
+  "date": "2026-12-02",
+  "status": "keine_belastbaren_quellen",
+  "note": "Geprüft wurden Euroraum-Inflation (Eurostat-Flash), Fed/EZB/Dollar sowie Zölle und Autoabsatz in Europa/China; die Suche lieferte keine Treffer von heute oder gestern aus Reuters, Bloomberg, FT, Handelsblatt, Eurostat oder Verbänden mit abrufbarem Inhalt, nur ältere Artikel und Vorschauen.",
+  "sources": [],
+  "class": null
+ },
+ {
+  "date": "2026-12-03",
+  "status": "ok",
+  "bullets": [
+   "Die Euroraum-Inflation sank im November von 4,0 % auf 3,7 %, dennoch wird für den 17. Dezember die dritte EZB-Zinserhöhung des Jahres erwartet.",
+   "Brent notiert laut AP bei 94,71 Dollar je Barrel, gegenüber rund 72 Dollar vor Beginn des Iran-Kriegs; ein dauerhaftes US-Iran-Abkommen fehlt.",
+   "In Deutschland stiegen die Pkw-Neuzulassungen im November um 4,4 %, die reiner Elektroautos um 78,3 % auf 38 % Marktanteil."
+  ],
+  "implication": "Für BMW eher negativ: Zins- und Energiekostenrisiken dürften Nachfrage und Marge belasten, während der deutsche E-Auto-Boom eine Absatzchance bietet.",
+  "sources": [
+   {
+    "name": "Reuters (via Global Banking & Finance Review)",
+    "url": "https://www.globalbankingandfinance.com/euro-zone-inflation-eases-december-rate-hike-still-likely/"
+   },
+   {
+    "name": "AP (via CP24)",
+    "url": "https://www.cp24.com/news/money/2026/12/03/world-stocks-are-mostly-higher-as-the-nvidia-inquiry-widens-in-the-us/"
+   },
+   {
+    "name": "VDIK",
+    "url": "https://www.vdik.de/2026/vdik-elektroautos-erreichen-im-november-neuen-rekordmarktanteil/"
+   }
+  ],
+  "class": -1,
+  "classifiedBy": "nachträglich (Claude, 2026-12-03)"
+ }
+]

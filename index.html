@@ -62,6 +62,15 @@ body{margin:0}
 .form{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin-top:8px}
 .form input,.form button{font:inherit;padding:8px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-width:0}
 .form button{background:var(--eu);color:#fff;border:0;cursor:pointer}
+.hist{display:flex;gap:4px;overflow-x:auto;padding-bottom:4px}
+.hist button{flex:1 0 30px;display:flex;flex-direction:column;align-items:stretch;background:none;border:0;border-radius:6px;padding:0 2px;color:var(--muted);font:11px "IBM Plex Mono",monospace;cursor:pointer}
+.hist button[aria-pressed=true]{background:var(--chip)}
+.hist .plot{position:relative;height:160px}
+.hist .plot::after{content:"";position:absolute;left:-4px;right:-4px;top:50%;border-top:1px solid var(--muted)}
+.hist .bar{position:absolute;left:15%;right:15%;z-index:1}
+.hist .none{position:absolute;left:0;right:0;top:calc(50% - 9px);z-index:1;font-size:13px}
+.scale{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12.5px;color:var(--muted);margin-bottom:10px}
+.scale i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px}
 </style></head><body>
 <div class="wrap">
   <header>
@@ -88,6 +97,14 @@ body{margin:0}
     <div class="card" id="agentsum" hidden style="margin:0 0 12px"><h3>Zusammenfassung des Prüf-Agenten</h3><p id="agentsumtxt"></p><p class="note" id="agentsumdate" style="margin-top:6px"></p></div>
     <div class="ins" id="insights"></div>
     <p class="note">Die Ableitung wird bei jedem Laden aus den aktuellen Datenzeilen neu berechnet – sie ist eine regelbasierte Auswertung, keine Anlageempfehlung.</p>
+  </section>
+
+  <section class="panel">
+    <h2>Track Record der Tagesableitungen</h2>
+    <div class="scale" id="scale"></div>
+    <div class="hist" id="hist"></div>
+    <div id="histdetail" style="margin-top:10px" aria-live="polite"></div>
+    <p class="note">Balken über der Nulllinie = positiv für BMW, darunter = negativ. × = keine belastbaren Quellen. Tag antippen für Details. Einträge bis 3.12.2026 wurden nachträglich aus dem Text der Ableitung eingestuft.</p>
   </section>
 
   <section class="panel">
@@ -288,6 +305,42 @@ function syncDaily(){
     document.getElementById('daily').hidden=false;
   }).catch(function(){});
 }
+// ---------- Track Record ----------
+var CL={'-2':['stark negativ','#8e1b14'],'-1':['negativ','#e0675c'],'0':['neutral','#8a97a3'],'1':['positiv','#52b788'],'2':['stark positiv','#0b6b45']};
+var histData=[],histSel=null;
+document.getElementById('scale').innerHTML=['-2','-1','0','1','2'].map(function(k){return '<span><i style="background:'+CL[k][1]+'"></i>'+CL[k][0]+'</span>'}).join('');
+function dm(s){return s.slice(8,10)+'.'+s.slice(5,7)+'.'}
+function renderHist(){
+  var box=document.getElementById('hist');
+  box.innerHTML=histData.map(function(e){
+    var c=e['class'],inner;
+    if(c==null||!CL[c])inner='<span class="none">'+(e.status==='ok'?'?':'×')+'</span>';
+    else{var h=c===0?'height:4px;top:calc(50% - 2px)':'height:'+Math.abs(c)*22+'%;'+(c>0?'bottom:50%':'top:50%');inner='<span class="bar" style="'+h+';background:'+CL[c][1]+'"></span>'}
+    var label=dm(e.date)+' '+(c!=null&&CL[c]?CL[c][0]:e.status==='ok'?'noch nicht eingestuft':'keine Ableitung');
+    return '<button type="button" data-d="'+esc(e.date)+'" aria-label="'+esc(label)+'" aria-pressed="'+(e.date===histSel)+'"><span class="plot">'+inner+'</span><span>'+esc(dm(e.date))+'</span></button>';
+  }).join('');
+  box.querySelectorAll('button').forEach(function(b){b.onclick=function(){histSel=b.dataset.d;renderHist()}});
+  var e=histData.filter(function(x){return x.date===histSel})[0],out=document.getElementById('histdetail');
+  if(!e){out.innerHTML='';return}
+  var c=e['class'];
+  out.innerHTML='<b>'+esc(dm(e.date))+' · '+(c!=null&&CL[c]?CL[c][0]:e.status==='ok'?'noch nicht eingestuft':'keine Ableitung')+'</b><p style="margin:4px 0">'+esc(e.implication||e.note||'')+'</p>'+
+   (e.bullets?'<ul style="margin:4px 0;padding-left:18px">'+e.bullets.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>':'')+
+   '<p class="note">'+(e.sources||[]).map(function(x){var u=/^https:\/\//.test(x.url||'')?x.url:'#';return '<a href="'+esc(u)+'" target="_blank" rel="noopener" style="color:inherit">'+esc(x.name||u)+'</a>'}).join(' · ')+'</p>';
+}
+function syncHist(){
+  var base='https://raw.githubusercontent.com/olga-wiz/bmw-tracker-data/main/';
+  function get(f){return fetch(base+f+'?t='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()})}
+  get('history.json').then(function(h){
+    return get('daily.json').catch(function(){return null}).then(function(d){
+      if(d&&d.date&&!h.some(function(x){return x.date===d.date}))h.push(d);
+      histData=h.sort(function(a,b){return a.date<b.date?-1:1});
+      if(!histSel&&h.length)histSel=h[h.length-1].date;
+      renderHist();
+      var el=document.getElementById('hist');el.scrollLeft=el.scrollWidth;
+    });
+  }).catch(function(){});
+}
+syncHist();setInterval(syncHist,1800000);
 try{var cd=JSON.parse(localStorage.getItem(CK)||'null');if(cd)applyRemote(cd)}catch(e){}
 sync();syncDaily();setInterval(function(){sync();syncDaily()},1800000);
 document.addEventListener('visibilitychange',function(){if(!document.hidden)sync()});
