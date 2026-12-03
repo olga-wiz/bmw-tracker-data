@@ -573,52 +573,146 @@
  },
  {
   "date": "2026-11-17",
-  "status": "keine_belastbaren_quellen",
-  "note": "Geprüft wurden Suchen zu BMW/Zöllen/China, EZB/Inflation/Ölpreis und chinesischen Konjunkturdaten. Die Treffer stammten überwiegend von 2025 oder aus nicht zugelassenen Quellen (Aggregatoren, FX-Blogs); es wurde keine aktuelle Primärquelle von heute oder den letzten 1–2 Tagen abgerufen, daher keine Ableitung.",
-  "sources": [],
-  "class": null
+  "status": "ok",
+  "class": 0,
+  "retro": true,
+  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+  "bullets": [
+   "Brent lag am Morgen bei 94,94 $, 1,74 $ unter dem Vortag, aber rund 30 $ über dem Vorjahr."
+  ],
+  "implication": "Neutral: leichte Entspannung bei weiter hohem Ölpreis.",
+  "sources": [
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/energy/articles/current-price-oil-november-17-133000868.html"
+   }
+  ],
+  "liveStatus": "keine_belastbaren_quellen",
+  "liveNote": "Geprüft wurden Suchen zu BMW/Zöllen/China, EZB/Inflation/Ölpreis und chinesischen Konjunkturdaten. Die Treffer stammten überwiegend von 2025 oder aus nicht zugelassenen Quellen (Aggregatoren, FX-Blogs); es wurde keine aktuelle Primärquelle von heute oder den letzten 1–2 Tagen abgerufen, daher keine Ableitung."
  },
  {
   "date": "2026-11-18",
-  "status": "keine_belastbaren_quellen",
-  "note": "Geprüft wurden BMW-Nachrichten, Euroraum-Inflation/EZB und China-Autoabsatz/EU-Zölle. Abrufbar war nur die BMW-Pressemitteilung vom 4. November (zu alt); die Quellen von heute (Reuters Breakingviews) und CNBC waren nicht abrufbar, übrige Treffer waren Aggregatoren oder ohne verifizierbares Datum – daher keine Ableitung.",
-  "sources": [],
-  "class": null
+  "status": "ok",
+  "class": -1,
+  "retro": true,
+  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+  "bullets": [
+   "Chinas Pkw-Einzelhandel lag vom 1. bis 15.11. um 25 % unter dem Vorjahr (CPCA)."
+  ],
+  "implication": "Negativ: anhaltend schwache Nachfrage im Kernmarkt China.",
+  "sources": [
+   {
+    "name": "Gasgoo",
+    "url": "https://autonews.gasgoo.com/articles/news/mid-november-sees-year-end-sales-push-fail-to-revive-chinas-auto-market-2123393524082585600"
+   }
+  ],
+  "liveStatus": "keine_belastbaren_quellen",
+  "liveNote": "Geprüft wurden BMW-Nachrichten, Euroraum-Inflation/EZB und China-Autoabsatz/EU-Zölle. Abrufbar war nur die BMW-Pressemitteilung vom 4. November (zu alt); die Quellen von heute (Reuters Breakingviews) und CNBC waren nicht abrufbar, übrige Treffer waren Aggregatoren oder ohne verifizierbares Datum – daher keine Ableitung."
  },
  {
   "date": "2026-11-19",
-  "status": "keine_belastbaren_quellen",
-  "note": "Geprüft wurden BMW-Nachrichten, EZB/Euroraum-Inflation, China-Autoabsatz/EU-Handel sowie US-Zölle/Fed/Ölpreis. Die Suchtreffer waren überwiegend Aggregatoren, ältere Artikel (Oktober 2026 oder früher) oder ohne verifizierbares Datum von heute/gestern; Primärquellen konnten nicht abgerufen werden – daher keine Ableitung.",
-  "sources": [],
-  "class": null
+  "status": "ok",
+  "class": -1,
+  "retro": true,
+  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+  "bullets": [
+   "CPCA erwartet für November in China rund 1,63 Mio. verkaufte Pkw, davon über 70 % mit neuen Antrieben."
+  ],
+  "implication": "Leicht negativ: Der Markt bleibt schwach (Prognose).",
+  "sources": [
+   {
+    "name": "CnEVPost",
+    "url": "https://cnevpost.com/2026/11/19/cpca-estimates-china-nov-nev-retail-1-15-million/"
+   }
+  ],
+  "liveStatus": "keine_belastbaren_quellen",
+  "liveNote": "Geprüft wurden BMW-Nachrichten, EZB/Euroraum-Inflation, China-Autoabsatz/EU-Handel sowie US-Zölle/Fed/Ölpreis. Die Suchtreffer waren überwiegend Aggregatoren, ältere Artikel (Oktober 2026 oder früher) oder ohne verifizierbares Datum von heute/gestern; Primärquellen konnten nicht abgerufen werden – daher keine Ableitung."
  },
  {
   "date": "2026-11-20",
-  "status": "keine_belastbaren_quellen",
-  "note": "Geprüft wurden Weltwirtschaft/Märkte, EZB/Zinsen, China-Autos/Zölle und BMW-Meldungen. Bloomberg und CNBC waren nicht abrufbar, offizielle Seiten (EZB, BMW Press Club, Destatis) wurden blockiert, die einzige lesbare Meldung von heute (BMWBLOG zu US-Zöllen) ist keine zugelassene Quelle; Reuters-Texte waren älter als 1–2 Tage.",
-  "sources": [],
-  "class": null
+  "status": "ok",
+  "class": 1,
+  "retro": true,
+  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+  "bullets": [
+   "BMW meldete den Start der Serienproduktion des vollelektrischen iX4 im Werk Debrecen."
+  ],
+  "implication": "Positiv: Ausbau des Elektro-Angebots.",
+  "sources": [
+   {
+    "name": "BMW Group Newsroom",
+    "url": "https://newsroom.bmwgroup.com/global/de/"
+   }
+  ],
+  "liveStatus": "keine_belastbaren_quellen",
+  "liveNote": "Geprüft wurden Weltwirtschaft/Märkte, EZB/Zinsen, China-Autos/Zölle und BMW-Meldungen. Bloomberg und CNBC waren nicht abrufbar, offizielle Seiten (EZB, BMW Press Club, Destatis) wurden blockiert, die einzige lesbare Meldung von heute (BMWBLOG zu US-Zöllen) ist keine zugelassene Quelle; Reuters-Texte waren älter als 1–2 Tage."
  },
  {
   "date": "2026-11-23",
-  "status": "keine_belastbaren_quellen",
-  "note": "Geprüft wurden Suchen zu BMW/Zöllen/China, EZB/Euroraum und US-China-Handel/Seltene Erden. Die Treffer waren überwiegend ältere Berichte (u. a. 09.11.2026 und 2025) oder Übersichtsseiten ohne abrufbaren Inhalt von heute; eine belastbare, tagesaktuelle Ableitung aus mindestens 2 zugelassenen Quellen war nicht möglich.",
-  "sources": [],
-  "class": null
+  "status": "ok",
+  "class": 1,
+  "retro": true,
+  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+  "bullets": [
+   "Der Einkaufsmanagerindex der Eurozone blieb im November bei 51,7; Deutschland stieg auf 55,0, Frankreich lag bei 46,2."
+  ],
+  "implication": "Leicht positiv: starke Dynamik in Deutschland, Schwäche in Frankreich.",
+  "sources": [
+   {
+    "name": "S&P Global",
+    "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/11/steady-eurozone-flash-pmi-masks-widening-growth-disparities"
+   },
+   {
+    "name": "MLQ",
+    "url": "https://mlq.ai/news/flash-pmis-germanys-growth-hits-a-56-month-high-as-france-slumps-and-the-euro-zone-holds-steady/"
+   }
+  ],
+  "liveStatus": "keine_belastbaren_quellen",
+  "liveNote": "Geprüft wurden Suchen zu BMW/Zöllen/China, EZB/Euroraum und US-China-Handel/Seltene Erden. Die Treffer waren überwiegend ältere Berichte (u. a. 09.11.2026 und 2025) oder Übersichtsseiten ohne abrufbaren Inhalt von heute; eine belastbare, tagesaktuelle Ableitung aus mindestens 2 zugelassenen Quellen war nicht möglich."
  },
  {
   "date": "2026-11-24",
-  "status": "keine_belastbaren_quellen",
-  "note": "Geprüft wurden Suchen zu BMW/Zöllen/China, EZB/Euroraum-Inflation und US-China-Handel. Die Treffer stammten überwiegend von Aggregatoren oder waren älter, und der Abruf der Primärquellen (Eurostat, EZB) war in diesem Lauf nicht möglich; eine belastbare Ableitung aus mindestens 2 zugelassenen Quellen war daher nicht möglich.",
-  "sources": [],
-  "class": null
+  "status": "ok",
+  "class": 1,
+  "retro": true,
+  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+  "bullets": [
+   "Die Pkw-Zulassungen in Europa (EU, EFTA, UK) stiegen im Oktober um 3,4 % (ACEA).",
+   "Der ifo-Geschäftsklimaindex stieg von 90,1 auf 90,6."
+  ],
+  "implication": "Positiv: Nachfrage und Stimmung in Europa verbessern sich.",
+  "sources": [
+   {
+    "name": "Yahoo Finance (ACEA)",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/europe-car-registrations-rise-3-055350520.html"
+   },
+   {
+    "name": "RTÉ (ifo)",
+    "url": "https://www.rte.ie/news/business/2026/1124/1600420-german-ifo-index/"
+   }
+  ],
+  "liveStatus": "keine_belastbaren_quellen",
+  "liveNote": "Geprüft wurden Suchen zu BMW/Zöllen/China, EZB/Euroraum-Inflation und US-China-Handel. Die Treffer stammten überwiegend von Aggregatoren oder waren älter, und der Abruf der Primärquellen (Eurostat, EZB) war in diesem Lauf nicht möglich; eine belastbare Ableitung aus mindestens 2 zugelassenen Quellen war daher nicht möglich."
  },
  {
   "date": "2026-11-25",
-  "status": "keine_belastbaren_quellen",
-  "note": "Geprüft wurden Suchen zu BMW/Zöllen/China, EZB/Euroraum-Inflation, US-China-Handel sowie Öl/Dollar/Fed. Die Treffer waren überwiegend älter (2018–2025) oder stammten von Aggregatoren statt aus zugelassenen Primärquellen; eine tagesaktuelle Ableitung aus mindestens 2 belastbaren Quellen war daher nicht möglich.",
-  "sources": [],
-  "class": null
+  "status": "ok",
+  "class": -1,
+  "retro": true,
+  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+  "bullets": [
+   "Die US-Regierung schlug neue Zölle von bis zu 20 % unter anderem gegen die EU und China vor.",
+   "Laut US-Regierung kommen sie nicht auf die bestehenden Autozölle obendrauf."
+  ],
+  "implication": "Leicht negativ: höheres Handelskonflikt-Risiko, Autos nicht direkt zusätzlich belastet.",
+  "sources": [
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/americas/20261125-trump-announces-new-tariffs-eu-china-despite-us-midterms-defeat"
+   }
+  ],
+  "liveStatus": "keine_belastbaren_quellen",
+  "liveNote": "Geprüft wurden Suchen zu BMW/Zöllen/China, EZB/Euroraum-Inflation, US-China-Handel sowie Öl/Dollar/Fed. Die Treffer waren überwiegend älter (2018–2025) oder stammten von Aggregatoren statt aus zugelassenen Primärquellen; eine tagesaktuelle Ableitung aus mindestens 2 belastbaren Quellen war daher nicht möglich."
  },
  {
   "date": "2026-11-26",
