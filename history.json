@@ -1,5 +1,224 @@
 [
  {
+  "date": "2026-10-01",
+  "status": "ok",
+  "class": -1,
+  "retro": true,
+  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+  "bullets": [
+   "Brent schloss mehr als 4 $ höher, nachdem China die Ölprodukt-Exporte ausgesetzt hatte.",
+   "Die deutsche Inflation stieg im September auf 3,3 % (August: 2,9 %)."
+  ],
+  "implication": "Negativ: Energie- und Inflationsdruck belasten Kosten und Kaufkraft.",
+  "sources": [
+   {
+    "name": "The Edge (Öl)",
+    "url": "https://theedgemalaysia.com/node/820270"
+   },
+   {
+    "name": "The Edge (Inflation)",
+    "url": "https://theedgemalaysia.com/node/819968"
+   }
+  ]
+ },
+ {
+  "date": "2026-10-02",
+  "status": "ok",
+  "class": -1,
+  "retro": true,
+  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+  "bullets": [
+   "Die Euroraum-Inflation sprang im September auf 3,8 % (August: 3,2 %), Energie erklärt knapp die Hälfte."
+  ],
+  "implication": "Negativ: höheres Zinsrisiko und schwächere Kaufkraft in Europa.",
+  "sources": [
+   {
+    "name": "Euronews",
+    "url": "https://www.euronews.com/2026/10/02/eurozone-inflation-spikes-to-38-is-your-country-on-the-worst-list"
+   }
+  ]
+ },
+ {
+  "date": "2026-10-05",
+  "status": "ok",
+  "class": -1,
+  "retro": true,
+  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+  "bullets": [
+   "Brent lag am Morgen (US-Ostküste) bei 105,81 $ je Barrel, 2,44 $ über dem Vortag."
+  ],
+  "implication": "Negativ: teure Energie belastet Logistik, Produktion und Nachfrage.",
+  "sources": [
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/energy/articles/current-price-oil-october-5-111535623.html"
+   }
+  ]
+ },
+ {
+  "date": "2026-10-06",
+  "status": "ok",
+  "class": -1,
+  "retro": true,
+  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+  "bullets": [
+   "Der deutsche Industrie-Auftragseingang fiel im August um 10,6 % zum Vormonat, ohne Großaufträge um 0,1 %."
+  ],
+  "implication": "Leicht negativ: schwaches Industriesignal, stark von Großaufträgen verzerrt.",
+  "sources": [
+   {
+    "name": "Destatis",
+    "url": "https://www.destatis.de/EN/Press/2026/10/PE26_354_421.html"
+   }
+  ]
+ },
+ {
+  "date": "2026-10-07",
+  "status": "ok",
+  "class": 0,
+  "retro": true,
+  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+  "bullets": [
+   "Die deutsche Industrieproduktion stieg im August um 2,0 %, die Autoproduktion sank laut Destatis-Auswertung um 5,4 %."
+  ],
+  "implication": "Neutral: Erholung der Industrie, aber nicht im Automobilbau.",
+  "sources": [
+   {
+    "name": "Admiral Markets (Destatis-Daten)",
+    "url": "https://admiralmarkets.com/analytics/traders-blog/germany-industrial-production-august-2026"
+   }
+  ]
+ },
+ {
+  "date": "2026-10-08",
+  "status": "ok",
+  "class": -1,
+  "retro": true,
+  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+  "bullets": [
+   "Brent stieg zeitweise um bis zu 5,7 %, nachdem der Iran Angriffe auf Tanker in der Straße von Hormus verstärkt hatte."
+  ],
+  "implication": "Negativ: Energie- und Lieferkettenrisiko steigt.",
+  "sources": [
+   {
+    "name": "Trading Economics",
+    "url": "https://tradingeconomics.com/commodity/brent-crude-oil/news/590852"
+   }
+  ]
+ },
+ {
+  "date": "2026-10-09",
+  "status": "ok",
+  "class": 1,
+  "retro": true,
+  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+  "bullets": [
+   "EU und China verständigten sich bei Gesprächen am 8./9.10. auf weitere Zollgespräche und leichtere Exportlizenzen für Seltene Erden und Magnete."
+  ],
+  "implication": "Positiv: geringeres Risiko eines Handelskonflikts und von Materialengpässen.",
+  "sources": [
+   {
+    "name": "Brussels Times",
+    "url": "https://www.brusselstimes.com/2357552/eu-china-trade-talks-grapple-with-tariffs-rare-earths-and-export-controls"
+   }
+  ]
+ },
+ {
+  "date": "2026-10-12",
+  "status": "ok",
+  "class": -1,
+  "retro": true,
+  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+  "bullets": [
+   "Chinas Pkw-Einzelhandel fiel im September um 28 % zum Vorjahr auf 1,618 Mio. Fahrzeuge (CPCA)."
+  ],
+  "implication": "Negativ: BMWs wichtiger Markt China schrumpft deutlich.",
+  "sources": [
+   {
+    "name": "Gasgoo",
+    "url": "https://autonews.gasgoo.com/articles/news/chinas-september-passenger-vehicle-market-retail-sales-slump-exports-cushion-wholesale-decline-2109588895686942720"
+   }
+  ]
+ },
+ {
+  "date": "2026-10-13",
+  "status": "ok",
+  "class": -2,
+  "retro": true,
+  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+  "bullets": [
+   "BMW lieferte im 3. Quartal 6,3 % weniger aus, in China 24,8 % weniger.",
+   "Europa legte um 2,7 % und die USA um 2,5 % zu."
+  ],
+  "implication": "Stark negativ: Der Einbruch in China trifft Absatz und Marge direkt.",
+  "sources": [
+   {
+    "name": "Reuters (via US News)",
+    "url": "https://money.usnews.com/investing/news/articles/2026-10-13/bmw-deliveries-fall-6-3-in-third-quarter-as-china-sales-slump"
+   }
+  ]
+ },
+ {
+  "date": "2026-10-14",
+  "status": "ok",
+  "class": -1,
+  "retro": true,
+  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+  "bullets": [
+   "Die US-Inflation stieg im September auf 3,7 % (August: 3,4 %), mehr als erwartet.",
+   "Chinas Exporte wuchsen um 36,3 %, die Autoexporte um 56,3 %."
+  ],
+  "implication": "Negativ: Zinsrisiko in den USA und mehr Konkurrenz durch chinesische Autoexporte.",
+  "sources": [
+   {
+    "name": "CNN",
+    "url": "https://edition.cnn.com/2026/10/14/economy/us-cpi-inflation-september"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/10/14/chinas-exports-likely-grew-by-double-digits-in-september.html"
+   }
+  ]
+ },
+ {
+  "date": "2026-10-15",
+  "status": "ok",
+  "class": -1,
+  "retro": true,
+  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+  "bullets": [
+   "Am Vortag gemeldet: US-Inflation 3,7 %, chinesische Autoexporte +56,3 %."
+  ],
+  "implication": "Leicht negativ: Zins- und Wettbewerbsdruck bleiben.",
+  "sources": [
+   {
+    "name": "CNN",
+    "url": "https://edition.cnn.com/2026/10/14/economy/us-cpi-inflation-september"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/10/14/chinas-exports-likely-grew-by-double-digits-in-september.html"
+   }
+  ]
+ },
+ {
+  "date": "2026-10-16",
+  "status": "ok",
+  "class": -1,
+  "retro": true,
+  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+  "bullets": [
+   "Eurostat-Endwert: Euroraum-Inflation im September 3,8 %, Kernrate 2,5 %."
+  ],
+  "implication": "Negativ: Der Preisdruck ist bestätigt, das Zinsrisiko bleibt.",
+  "sources": [
+   {
+    "name": "Trading Economics",
+    "url": "https://tradingeconomics.com/euro-area/inflation-cpi/news/592744"
+   }
+  ]
+ },
+ {
   "date": "2026-11-17",
   "status": "keine_belastbaren_quellen",
   "note": "Geprüft wurden Suchen zu BMW/Zöllen/China, EZB/Inflation/Ölpreis und chinesischen Konjunkturdaten. Die Treffer stammten überwiegend von 2025 oder aus nicht zugelassenen Quellen (Aggregatoren, FX-Blogs); es wurde keine aktuelle Primärquelle von heute oder den letzten 1–2 Tagen abgerufen, daher keine Ableitung.",
