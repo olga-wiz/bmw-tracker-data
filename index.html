@@ -97,12 +97,12 @@ body{margin:0}
   </section>
 
   <section class="panel">
-    <h2>Track Record der Tagesableitungen</h2>
+    <h2>Track Record: Rückschau und Tagesableitungen</h2>
     <div class="scale" id="scale"></div>
-    <div class="ranges" id="ranges"><button type="button" data-r="14">2W</button><button type="button" data-r="30">1M</button><button type="button" data-r="91">3M</button><button type="button" data-r="365">1J</button><button type="button" data-r="data">Datenbestand</button><button type="button" data-r="all">Seit 2020</button></div>
+    <div class="ranges" id="ranges"><button type="button" data-r="14">2W</button><button type="button" data-r="30">1M</button><button type="button" data-r="91">3M</button><button type="button" data-r="365">1J</button><button type="button" data-r="data">Tageswerte</button><button type="button" data-r="all">Seit 2020</button></div>
     <div class="hist" id="hist"></div>
     <div id="histdetail" style="margin-top:10px" aria-live="polite"></div>
-    <p class="note">Trackpad: zwei Finger hoch/runter oder Pinch zoomt, seitlich verschiebt, Klicken und Ziehen wählt einen Zeitraum, Doppelklick setzt zurück. Linie = Stimmungsindex (0–100) nach RSI-Optik: Mittel der letzten bis zu 5 Einstufungen, 50 = neutral, ab 70 deutlich positiv, bis 30 deutlich negativ. Kein RSI im finanzmathematischen Sinn. Punktfarbe = Einstufung des Tages, × = keine belastbaren Quellen. Einträge bis 3.12.2026 wurden nachträglich aus dem Text eingestuft.</p>
+    <p class="note"><b>Blau gestrichelt = Rückschau je Quartal</b>, nur zur Darstellung, aus der berichteten EBIT-Marge: ab 10 % stark positiv, 8 bis unter 10 % positiv, 5 bis unter 8 % neutral, 2 bis unter 5 % negativ, unter 2 % stark negativ. Keine Tagesableitungen und keine Trefferbilanz. Violett = Tageswerte. Trackpad: zwei Finger hoch/runter oder Pinch zoomt, seitlich verschiebt, Klicken und Ziehen wählt einen Zeitraum, Doppelklick setzt zurück. Linie = Stimmungsindex (0–100) nach RSI-Optik: Mittel der letzten bis zu 5 Einstufungen, 50 = neutral, ab 70 deutlich positiv, bis 30 deutlich negativ. Kein RSI im finanzmathematischen Sinn. Punktfarbe = Einstufung des Tages, × = keine belastbaren Quellen. Einträge bis 3.12.2026 wurden nachträglich aus dem Text eingestuft.</p>
   </section>
 
   <section class="panel">
@@ -263,7 +263,7 @@ function buildChart(){
   lg.innerHTML=ds.map(function(d){return '<span data-k="'+d.key+'" class="'+(hidden[d.key]?'off':'')+'"><i style="border-color:'+css(d.color)+';'+(d.dash?'border-top-style:dashed':'')+(d.w===0?'border-top-style:dotted':'')+'"></i>'+d.label+'</span>'}).join('');
   lg.querySelectorAll('span').forEach(function(s){s.onclick=function(){hidden[s.dataset.k]=!hidden[s.dataset.k];buildChart()}});
 }
-function renderAll(){renderStatus();renderKpis();renderInsights();renderTable();buildChart()}
+function renderAll(){renderStatus();renderKpis();renderInsights();renderTable();buildChart();if(typeof histData!=='undefined'&&histData)renderHist()}
 
 merge([]);renderAll();
 try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',buildChart);
@@ -330,19 +330,20 @@ function syncDaily(){
     if(Math.abs(p-a)>6)return setView(at(Math.min(a,p)),at(Math.max(a,p)));
     var t=at(p),best=null;
     histData.forEach(function(e){var d=Math.abs(ts(e.date)+DAY/2-t);if(!best||d<best[0])best=[d,e.date]});
-    histSel=best[1];renderHist();
+    quarters().forEach(function(q){var d=Math.abs(q.t-t);if(!best||d<best[0])best=[d,q.id]});
+    if(best){histSel=best[1];renderHist()}
   });
-  box.addEventListener('dblclick',function(){preset('data')});
+  box.addEventListener('dblclick',function(){preset('all')});
   document.querySelectorAll('#ranges button').forEach(function(b){b.onclick=function(){preset(b.dataset.r)}});
   window.addEventListener('resize',function(){renderHist()});
 })();
 var CL={'-2':['stark negativ','#8e1b14'],'-1':['negativ','#e0675c'],'0':['neutral','#8a97a3'],'1':['positiv','#52b788'],'2':['stark positiv','#0b6b45']};
-var histData=[],histSel=null;
+var histData=null,histSel=null;
 document.getElementById('scale').innerHTML=['-2','-1','0','1','2'].map(function(k){return '<span><i style="background:'+CL[k][1]+'"></i>'+CL[k][0]+'</span>'}).join('');
 function dm(s){return s.slice(8,10)+'.'+s.slice(5,7)+'.'}
 var DAY=86400000,H0=Date.UTC(2020,0,1),view=null,geo=null;
 function ts(d){return Date.parse(d+'T00:00:00Z')}
-function bounds(){var last=histData.length?ts(histData[histData.length-1].date):H0;return [H0,last+DAY]}
+function bounds(){var last=histData&&histData.length?ts(histData[histData.length-1].date):H0;return [H0,last+DAY]}
 function setView(a,z){
   var B=bounds(),span=Math.min(Math.max(z-a,7*DAY),B[1]-B[0]);
   var m=(a+z)/2;a=m-span/2;
@@ -351,13 +352,16 @@ function setView(a,z){
 function preset(k){
   var B=bounds();
   if(k==='all')return setView(B[0],B[1]);
-  if(k==='data')return setView(histData.length?ts(histData[0].date)-DAY:B[0],B[1]);
+  if(k==='data')return setView(histData&&histData.length?ts(histData[0].date)-DAY:B[0],B[1]);
   setView(B[1]-Number(k)*DAY,B[1]);
 }
+// Rückschau: je Quartal aus der berichteten EBIT-Marge, nur zur Darstellung
+function qClass(m){return m>=10?2:m>=8?1:m>=5?0:m>=2?-1:-2}
+function quarters(){return rows.filter(function(r){return r.margin!=null}).map(function(r){return {id:'Q'+r.q+' '+r.y,t:Date.UTC(r.y,r.q*3,0),m:r.margin,c:qClass(r.margin)}})}
 function renderHist(){
   var box=document.getElementById('hist');
-  if(!histData.length)return;
-  if(!view){preset('data');return}
+  if(!histData)return;
+  if(!view){preset('all');return}
   var W=Math.max(280,box.clientWidth),H=220,L=4,R=28,top=10,ph=176,pw=W-L-R,span=view[1]-view[0];
   geo={L:L,pw:pw};
   function y(v){return top+(100-v)/100*ph}
@@ -370,6 +374,13 @@ function renderHist(){
   var g='<rect x="'+L+'" y="'+y(70)+'" width="'+pw+'" height="'+(y(30)-y(70))+'" fill="#7e57c2" opacity=".10"/>';
   [100,70,50,30,0].forEach(function(v){g+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y(v)+'" y2="'+y(v)+'" stroke="var(--muted)" opacity="'+(v===70||v===30?'.9':'.25')+'"'+(v===70||v===30?' stroke-dasharray="4 4"':'')+'/><text x="'+(W-R+5)+'" y="'+(y(v)+4)+'">'+v+'</text>'});
   var plot='';
+  var qs=quarters(),qv=function(q){return 50+25*q.c};
+  if(qs.length>1)plot+='<polyline fill="none" stroke="var(--eu)" stroke-width="2" stroke-dasharray="6 4" points="'+qs.map(function(q){return x(q.t)+','+y(qv(q))}).join(' ')+'"/>';
+  qs.forEach(function(q){
+    var cx=x(q.t);if(cx<L||cx>L+pw)return;
+    if(q.id===histSel)plot+='<line x1="'+cx+'" x2="'+cx+'" y1="'+top+'" y2="'+(top+ph)+'" stroke="var(--ink)" opacity=".4"/>';
+    plot+='<rect x="'+(cx-4)+'" y="'+(y(qv(q))-4)+'" width="8" height="8" fill="var(--surface)" stroke="'+CL[q.c][1]+'" stroke-width="2.5"/>';
+  });
   if(pts.length>1)plot+='<polyline fill="none" stroke="#7e57c2" stroke-width="2.5" stroke-linejoin="round" points="'+pts.map(function(p){return p.join(',')}).join(' ')+'"/>';
   var dayW=pw*DAY/span;
   histData.forEach(function(e,i){
@@ -390,6 +401,8 @@ function renderHist(){
   });
   box.innerHTML='<svg width="'+W+'" height="'+H+'" role="img" aria-label="Stimmungsindex im Zeitverlauf"><defs><clipPath id="hc"><rect x="'+L+'" y="0" width="'+pw+'" height="'+H+'"/></clipPath></defs>'+g+'<g clip-path="url(#hc)">'+plot+'</g><rect id="hsel" y="'+top+'" height="'+ph+'" width="0" fill="var(--eu)" opacity=".2"/></svg>';
   var e=histData.filter(function(x){return x.date===histSel})[0],out=document.getElementById('histdetail');
+  var q=qs.filter(function(x){return x.id===histSel})[0];
+  if(q){out.innerHTML='<b>'+q.id+' · '+CL[q.c][0]+' (Rückschau)</b><p style="margin:4px 0">EBIT-Marge Automobile: '+pct(q.m)+'</p>';return}
   if(!e){out.innerHTML='';return}
   var c=e['class'];
   out.innerHTML='<b>'+esc(dm(e.date))+' · '+(c!=null&&CL[c]?CL[c][0]:e.status==='ok'?'noch nicht eingestuft':'keine Ableitung')+'</b><p style="margin:4px 0">'+esc(e.implication||e.note||'')+'</p>'+
