@@ -102,7 +102,7 @@ body{margin:0}
     <div class="ranges" id="ranges"><button type="button" data-r="14">2W</button><button type="button" data-r="30">1M</button><button type="button" data-r="91">3M</button><button type="button" data-r="365">1J</button><button type="button" data-r="data">Tageswerte</button><button type="button" data-r="all">Seit 2020</button></div>
     <div class="hist" id="hist"></div>
     <div id="histdetail" style="margin-top:10px" aria-live="polite"></div>
-    <p class="note"><b>Blau gestrichelt = Rückschau je Quartal</b>, nur zur Darstellung, aus der berichteten EBIT-Marge: ab 10 % stark positiv, 8 bis unter 10 % positiv, 5 bis unter 8 % neutral, 2 bis unter 5 % negativ, unter 2 % stark negativ. Keine Tagesableitungen und keine Trefferbilanz. Violett = Tageswerte. Trackpad: zwei Finger hoch/runter oder Pinch zoomt, seitlich verschiebt, Klicken und Ziehen wählt einen Zeitraum, Doppelklick setzt zurück. Linie = Stimmungsindex (0–100) nach RSI-Optik: Mittel der letzten bis zu 5 Einstufungen, 50 = neutral, ab 70 deutlich positiv, bis 30 deutlich negativ. Kein RSI im finanzmathematischen Sinn. Punktfarbe = Einstufung des Tages, × = keine belastbaren Quellen. Einträge bis 3.12.2026 wurden nachträglich aus dem Text eingestuft.</p>
+    <p class="note"><b>Blau gestrichelt = Rückschau je Quartal</b>, nur zur Darstellung, aus der berichteten EBIT-Marge: ab 10 % stark positiv, 8 bis unter 10 % positiv, 5 bis unter 8 % neutral, 2 bis unter 5 % negativ, unter 2 % stark negativ. Keine Tagesableitungen und keine Trefferbilanz. Violett = Tageswerte. Violett gepunktet = Übergang vom letzten Quartal zum ersten Tageswert, ohne Daten dazwischen. Trackpad: zwei Finger hoch/runter oder Pinch zoomt, seitlich verschiebt, Klicken und Ziehen wählt einen Zeitraum, Doppelklick setzt zurück. Linie = Stimmungsindex (0–100) nach RSI-Optik: Mittel der letzten bis zu 5 Einstufungen, 50 = neutral, ab 70 deutlich positiv, bis 30 deutlich negativ. Kein RSI im finanzmathematischen Sinn. Punktfarbe = Einstufung des Tages, × = keine belastbaren Quellen. Einträge bis 3.12.2026 wurden nachträglich aus dem Text eingestuft.</p>
   </section>
 
   <section class="panel">
@@ -381,6 +381,9 @@ function renderHist(){
     if(q.id===histSel)plot+='<line x1="'+cx+'" x2="'+cx+'" y1="'+top+'" y2="'+(top+ph)+'" stroke="var(--ink)" opacity=".4"/>';
     plot+='<rect x="'+(cx-4)+'" y="'+(y(qv(q))-4)+'" width="8" height="8" fill="var(--surface)" stroke="'+CL[q.c][1]+'" stroke-width="2.5"/>';
   });
+  // Übergang: letztes Quartal mit dem ersten Tageswert verbinden (keine Messwerte dazwischen)
+  var lq=qs[qs.length-1];
+  if(lq&&pts.length)plot+='<line id="hbridge" x1="'+x(lq.t)+'" y1="'+y(qv(lq))+'" x2="'+pts[0][0]+'" y2="'+pts[0][1]+'" stroke="#7e57c2" stroke-width="2" stroke-dasharray="2 4"/>';
   if(pts.length>1)plot+='<polyline fill="none" stroke="#7e57c2" stroke-width="2.5" stroke-linejoin="round" points="'+pts.map(function(p){return p.join(',')}).join(' ')+'"/>';
   var dayW=pw*DAY/span;
   histData.forEach(function(e,i){
