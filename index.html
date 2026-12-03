@@ -62,13 +62,9 @@ body{margin:0}
 .form{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin-top:8px}
 .form input,.form button{font:inherit;padding:8px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-width:0}
 .form button{background:var(--eu);color:#fff;border:0;cursor:pointer}
-.hist{display:flex;gap:4px;overflow-x:auto;padding-bottom:4px}
-.hist button{flex:1 0 30px;display:flex;flex-direction:column;align-items:stretch;background:none;border:0;border-radius:6px;padding:0 2px;color:var(--muted);font:11px "IBM Plex Mono",monospace;cursor:pointer}
-.hist button[aria-pressed=true]{background:var(--chip)}
-.hist .plot{position:relative;height:160px}
-.hist .plot::after{content:"";position:absolute;left:-4px;right:-4px;top:50%;border-top:1px solid var(--muted)}
-.hist .bar{position:absolute;left:15%;right:15%;z-index:1}
-.hist .none{position:absolute;left:0;right:0;top:calc(50% - 9px);z-index:1;font-size:13px}
+.hist{overflow-x:auto;padding-bottom:4px}
+.hist svg{display:block;font:11px "IBM Plex Mono",monospace;fill:var(--muted)}
+.hist .day{cursor:pointer}
 .scale{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12.5px;color:var(--muted);margin-bottom:10px}
 .scale i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px}
 </style></head><body>
@@ -104,7 +100,7 @@ body{margin:0}
     <div class="scale" id="scale"></div>
     <div class="hist" id="hist"></div>
     <div id="histdetail" style="margin-top:10px" aria-live="polite"></div>
-    <p class="note">Balken über der Nulllinie = positiv für BMW, darunter = negativ. × = keine belastbaren Quellen. Tag antippen für Details. Einträge bis 3.12.2026 wurden nachträglich aus dem Text der Ableitung eingestuft.</p>
+    <p class="note">Linie = Stimmungsindex (0–100) nach RSI-Optik: Mittel der letzten bis zu 5 Einstufungen, 50 = neutral, ab 70 deutlich positiv, bis 30 deutlich negativ. Kein RSI im finanzmathematischen Sinn. Punktfarbe = Einstufung des Tages, × = keine belastbaren Quellen. Einträge bis 3.12.2026 wurden nachträglich aus dem Text eingestuft.</p>
   </section>
 
   <section class="panel">
@@ -312,14 +308,31 @@ document.getElementById('scale').innerHTML=['-2','-1','0','1','2'].map(function(
 function dm(s){return s.slice(8,10)+'.'+s.slice(5,7)+'.'}
 function renderHist(){
   var box=document.getElementById('hist');
-  box.innerHTML=histData.map(function(e){
-    var c=e['class'],inner;
-    if(c==null||!CL[c])inner='<span class="none">'+(e.status==='ok'?'?':'×')+'</span>';
-    else{var h=c===0?'height:4px;top:calc(50% - 2px)':'height:'+Math.abs(c)*22+'%;'+(c>0?'bottom:50%':'top:50%');inner='<span class="bar" style="'+h+';background:'+CL[c][1]+'"></span>'}
-    var label=dm(e.date)+' '+(c!=null&&CL[c]?CL[c][0]:e.status==='ok'?'noch nicht eingestuft':'keine Ableitung');
-    return '<button type="button" data-d="'+esc(e.date)+'" aria-label="'+esc(label)+'" aria-pressed="'+(e.date===histSel)+'"><span class="plot">'+inner+'</span><span>'+esc(dm(e.date))+'</span></button>';
-  }).join('');
-  box.querySelectorAll('button').forEach(function(b){b.onclick=function(){histSel=b.dataset.d;renderHist()}});
+  var n=histData.length,step=44,L=4,R=28,W=Math.max(320,L+R+n*step),H=220,top=10,ph=176;
+  function y(v){return top+(100-v)/100*ph}
+  function x(i){return L+step/2+i*(W-L-R-step)/Math.max(1,n-1)}
+  // Stimmungsindex: Mittel der letzten 5 Einstufungen, -2..+2 auf 0..100 abgebildet
+  var win=[],pts=[],vals=histData.map(function(e,i){
+    var c=e['class'];if(c==null||!CL[c])return null;
+    win.push(c);if(win.length>5)win.shift();
+    var v=50+25*win.reduce(function(a,b){return a+b},0)/win.length;pts.push([x(i),y(v)]);return v});
+  var g='<rect x="'+L+'" y="'+y(70)+'" width="'+(W-L-R)+'" height="'+(y(30)-y(70))+'" fill="#7e57c2" opacity=".10"/>';
+  [100,70,50,30,0].forEach(function(v){g+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y(v)+'" y2="'+y(v)+'" stroke="var(--muted)" stroke-width="1" opacity="'+(v===70||v===30?'.9':'.25')+'"'+(v===70||v===30?' stroke-dasharray="4 4"':'')+'/><text x="'+(W-R+5)+'" y="'+(y(v)+4)+'">'+v+'</text>'});
+  if(pts.length>1)g+='<polyline fill="none" stroke="#7e57c2" stroke-width="2.5" stroke-linejoin="round" points="'+pts.map(function(p){return p.join(',')}).join(' ')+'"/>';
+  histData.forEach(function(e,i){
+    var v=vals[i],c=e['class'],label=dm(e.date)+' '+(v!=null?CL[c][0]+', Index '+Math.round(v):e.status==='ok'?'noch nicht eingestuft':'keine Ableitung');
+    g+='<g class="day" data-d="'+esc(e.date)+'" tabindex="0" role="button" aria-label="'+esc(label)+'" aria-pressed="'+(e.date===histSel)+'">'+
+      '<rect x="'+(x(i)-step/2+1)+'" y="0" width="'+(step-2)+'" height="'+H+'" rx="4" fill="'+(e.date===histSel?'var(--muted)':'transparent')+'" fill-opacity=".14"/>'+
+      (v!=null?'<circle cx="'+x(i)+'" cy="'+y(v)+'" r="5" fill="'+CL[c][1]+'" stroke="var(--surface)" stroke-width="1.5"/>':'<text x="'+x(i)+'" y="'+(y(0)-4)+'" text-anchor="middle">'+(e.status==='ok'?'?':'×')+'</text>')+
+      '<text x="'+x(i)+'" y="'+(H-8)+'" text-anchor="middle">'+esc(dm(e.date))+'</text></g>';
+  });
+  var sl=box.scrollLeft;
+  box.innerHTML='<svg width="'+W+'" height="'+H+'" viewBox="0 0 '+W+' '+H+'">'+g+'</svg>';
+  box.scrollLeft=sl;
+  box.querySelectorAll('.day').forEach(function(d){
+    function pick(){histSel=d.getAttribute('data-d');renderHist()}
+    d.onclick=pick;d.onkeydown=function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();pick()}};
+  });
   var e=histData.filter(function(x){return x.date===histSel})[0],out=document.getElementById('histdetail');
   if(!e){out.innerHTML='';return}
   var c=e['class'];
