@@ -1,26 +1,22 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "status": "ok",
   "class": -1,
   "bullets": [
-    "Für die Fed-Sitzung am 8./9. Dezember gilt eine Zinserhöhung um 0,25 Punkte als praktisch eingepreist; die zehnjährige US-Rendite stieg auf rund 5,10 % (Reuters).",
-    "Der Dollarindex erreichte mit 105,11 den höchsten Stand seit März 2025 (Reuters).",
-    "Brent lag am Freitagmorgen bei 93,00 Dollar je Barrel; der Iran greift laut Reuters weiterhin Tanker in der Straße von Hormus an.",
-    "Der Einzelhandelsumsatz im Euroraum stieg im Oktober real um 0,4 % zum Vormonat (September: −0,7 %), in Deutschland lag er 2,0 % unter Vorjahr."
+    "Deutsche Industrieaufträge sanken im Oktober um 3,1 % zum Vormonat (erwartet: +1,0 %), die der Automobilindustrie um 7,9 % (AWP/Destatis).",
+    "Die Inlandsaufträge brachen um 10,5 % ein, die Auslandsaufträge legten um 2,1 % zu.",
+    "Laut Reuters-Umfrage dürften Chinas Exporte im November um 30,5 % gestiegen sein, während die offizielle Industriestimmung zum zweiten Mal in Folge schwächer ausfiel.",
+    "Der US-China-Zollwaffenstillstand läuft am 10. Januar aus; die EU begrenzt Hybrid-Importe aus China auf 350.000 Fahrzeuge pro Jahr (Reuters)."
   ],
-  "implication": "Für BMW eher negativ: Höhere US-Zinsen und Ölrisiken dürften Finanzierung, Nachfrage und Kosten belasten, während die Konsumerholung im Euroraum nur begrenzt stützt.",
+  "implication": "Für BMW eher negativ: Schwache deutsche Autonachfrage, Chinas Exportdruck und der ungewisse Zollstreit belasten Absatz und Marge, während die EU-Importgrenze nur begrenzt entlastet.",
   "sources": [
     {
-      "name": "Reuters (via Yahoo Finance)",
-      "url": "https://finance.yahoo.com/markets/articles/asian-shares-rise-tech-rally-022321528.html"
+      "name": "Reuters (via Investing.com)",
+      "url": "https://www.investing.com/news/economy-news/chinas-exports-seen-extending-solid-momentum-in-november-reuters-poll-5070027"
     },
     {
-      "name": "Reuters (via Business Recorder)",
-      "url": "https://www.brecorder.com/news/40452064/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions"
-    },
-    {
-      "name": "Investing.com (Eurostat-Daten)",
-      "url": "https://www.investing.com/news/economic-indicators/euro-area-retail-trade-volume-rises-04-in-october-93CH-5066889"
+      "name": "AWP/Destatis (via cash.ch)",
+      "url": "https://www.cash.ch/news/deutsche-industrieauftrage-sinken-dampfer-fur-autoindustrie-990849"
     }
   ]
 }

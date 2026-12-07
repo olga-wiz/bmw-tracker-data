@@ -1,852 +1,852 @@
 [
- {
-  "date": "2026-10-01",
-  "status": "ok",
-  "class": -1,
-  "retro": true,
-  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
-  "bullets": [
-   "Brent schloss mehr als 4 $ höher, nachdem China die Ölprodukt-Exporte ausgesetzt hatte.",
-   "Die deutsche Inflation stieg im September auf 3,3 % (August: 2,9 %)."
-  ],
-  "implication": "Negativ: Energie- und Inflationsdruck belasten Kosten und Kaufkraft.",
-  "sources": [
-   {
-    "name": "The Edge (Öl)",
-    "url": "https://theedgemalaysia.com/node/820270"
-   },
-   {
-    "name": "The Edge (Inflation)",
-    "url": "https://theedgemalaysia.com/node/819968"
-   }
-  ]
- },
- {
-  "date": "2026-10-02",
-  "status": "ok",
-  "class": -1,
-  "retro": true,
-  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
-  "bullets": [
-   "Die Euroraum-Inflation sprang im September auf 3,8 % (August: 3,2 %), Energie erklärt knapp die Hälfte."
-  ],
-  "implication": "Negativ: höheres Zinsrisiko und schwächere Kaufkraft in Europa.",
-  "sources": [
-   {
-    "name": "Euronews",
-    "url": "https://www.euronews.com/2026/10/02/eurozone-inflation-spikes-to-38-is-your-country-on-the-worst-list"
-   }
-  ]
- },
- {
-  "date": "2026-10-05",
-  "status": "ok",
-  "class": -1,
-  "retro": true,
-  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
-  "bullets": [
-   "Brent lag am Morgen (US-Ostküste) bei 105,81 $ je Barrel, 2,44 $ über dem Vortag."
-  ],
-  "implication": "Negativ: teure Energie belastet Logistik, Produktion und Nachfrage.",
-  "sources": [
-   {
-    "name": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/energy/articles/current-price-oil-october-5-111535623.html"
-   }
-  ]
- },
- {
-  "date": "2026-10-06",
-  "status": "ok",
-  "class": -1,
-  "retro": true,
-  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
-  "bullets": [
-   "Der deutsche Industrie-Auftragseingang fiel im August um 10,6 % zum Vormonat, ohne Großaufträge um 0,1 %."
-  ],
-  "implication": "Leicht negativ: schwaches Industriesignal, stark von Großaufträgen verzerrt.",
-  "sources": [
-   {
-    "name": "Destatis",
-    "url": "https://www.destatis.de/EN/Press/2026/10/PE26_354_421.html"
-   }
-  ]
- },
- {
-  "date": "2026-10-07",
-  "status": "ok",
-  "class": 0,
-  "retro": true,
-  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
-  "bullets": [
-   "Die deutsche Industrieproduktion stieg im August um 2,0 %, die Autoproduktion sank laut Destatis-Auswertung um 5,4 %."
-  ],
-  "implication": "Neutral: Erholung der Industrie, aber nicht im Automobilbau.",
-  "sources": [
-   {
-    "name": "Admiral Markets (Destatis-Daten)",
-    "url": "https://admiralmarkets.com/analytics/traders-blog/germany-industrial-production-august-2026"
-   }
-  ]
- },
- {
-  "date": "2026-10-08",
-  "status": "ok",
-  "class": -1,
-  "retro": true,
-  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
-  "bullets": [
-   "Brent stieg zeitweise um bis zu 5,7 %, nachdem der Iran Angriffe auf Tanker in der Straße von Hormus verstärkt hatte."
-  ],
-  "implication": "Negativ: Energie- und Lieferkettenrisiko steigt.",
-  "sources": [
-   {
-    "name": "Trading Economics",
-    "url": "https://tradingeconomics.com/commodity/brent-crude-oil/news/590852"
-   }
-  ]
- },
- {
-  "date": "2026-10-09",
-  "status": "ok",
-  "class": 1,
-  "retro": true,
-  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
-  "bullets": [
-   "EU und China verständigten sich bei Gesprächen am 8./9.10. auf weitere Zollgespräche und leichtere Exportlizenzen für Seltene Erden und Magnete."
-  ],
-  "implication": "Positiv: geringeres Risiko eines Handelskonflikts und von Materialengpässen.",
-  "sources": [
-   {
-    "name": "Brussels Times",
-    "url": "https://www.brusselstimes.com/2357552/eu-china-trade-talks-grapple-with-tariffs-rare-earths-and-export-controls"
-   }
-  ]
- },
- {
-  "date": "2026-10-12",
-  "status": "ok",
-  "class": -1,
-  "retro": true,
-  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
-  "bullets": [
-   "Chinas Pkw-Einzelhandel fiel im September um 28 % zum Vorjahr auf 1,618 Mio. Fahrzeuge (CPCA)."
-  ],
-  "implication": "Negativ: BMWs wichtiger Markt China schrumpft deutlich.",
-  "sources": [
-   {
-    "name": "Gasgoo",
-    "url": "https://autonews.gasgoo.com/articles/news/chinas-september-passenger-vehicle-market-retail-sales-slump-exports-cushion-wholesale-decline-2109588895686942720"
-   }
-  ]
- },
- {
-  "date": "2026-10-13",
-  "status": "ok",
-  "class": -2,
-  "retro": true,
-  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
-  "bullets": [
-   "BMW lieferte im 3. Quartal 6,3 % weniger aus, in China 24,8 % weniger.",
-   "Europa legte um 2,7 % und die USA um 2,5 % zu."
-  ],
-  "implication": "Stark negativ: Der Einbruch in China trifft Absatz und Marge direkt.",
-  "sources": [
-   {
-    "name": "Reuters (via US News)",
-    "url": "https://money.usnews.com/investing/news/articles/2026-10-13/bmw-deliveries-fall-6-3-in-third-quarter-as-china-sales-slump"
-   }
-  ]
- },
- {
-  "date": "2026-10-14",
-  "status": "ok",
-  "class": -1,
-  "retro": true,
-  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
-  "bullets": [
-   "Die US-Inflation stieg im September auf 3,7 % (August: 3,4 %), mehr als erwartet.",
-   "Chinas Exporte wuchsen um 36,3 %, die Autoexporte um 56,3 %."
-  ],
-  "implication": "Negativ: Zinsrisiko in den USA und mehr Konkurrenz durch chinesische Autoexporte.",
-  "sources": [
-   {
-    "name": "CNN",
-    "url": "https://edition.cnn.com/2026/10/14/economy/us-cpi-inflation-september"
-   },
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/10/14/chinas-exports-likely-grew-by-double-digits-in-september.html"
-   }
-  ]
- },
- {
-  "date": "2026-10-15",
-  "status": "ok",
-  "class": -1,
-  "retro": true,
-  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
-  "bullets": [
-   "Am Vortag gemeldet: US-Inflation 3,7 %, chinesische Autoexporte +56,3 %."
-  ],
-  "implication": "Leicht negativ: Zins- und Wettbewerbsdruck bleiben.",
-  "sources": [
-   {
-    "name": "CNN",
-    "url": "https://edition.cnn.com/2026/10/14/economy/us-cpi-inflation-september"
-   },
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/10/14/chinas-exports-likely-grew-by-double-digits-in-september.html"
-   }
-  ]
- },
- {
-  "date": "2026-10-16",
-  "status": "ok",
-  "class": -1,
-  "retro": true,
-  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
-  "bullets": [
-   "Eurostat-Endwert: Euroraum-Inflation im September 3,8 %, Kernrate 2,5 %."
-  ],
-  "implication": "Negativ: Der Preisdruck ist bestätigt, das Zinsrisiko bleibt.",
-  "sources": [
-   {
-    "name": "Trading Economics",
-    "url": "https://tradingeconomics.com/euro-area/inflation-cpi/news/592744"
-   }
-  ]
- },
- {
-  "date": "2026-10-19",
-  "status": "ok",
-  "class": -1,
-  "retro": true,
-  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
-  "bullets": [
-   "Chinas Wirtschaft wuchs im 3. Quartal um 4,5 %, Binnennachfrage und Immobilien blieben schwach."
-  ],
-  "implication": "Leicht negativ: schwache Nachfrage in einem Kernmarkt.",
-  "sources": [
-   {
-    "name": "FN News",
-    "url": "https://en.fnnews.com/news/202610191820411115"
-   }
-  ]
- },
- {
-  "date": "2026-10-20",
-  "status": "ok",
-  "class": -1,
-  "retro": true,
-  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
-  "bullets": [
-   "Brent lag bei 112,85 $ je Barrel, 2,75 $ über dem Vortag."
-  ],
-  "implication": "Negativ: hohe Energie- und Logistikkosten.",
-  "sources": [
-   {
-    "name": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/energy/articles/current-price-oil-october-20-123000721.html"
-   }
-  ]
- },
- {
-  "date": "2026-10-21",
-  "status": "ok",
-  "class": -1,
-  "retro": true,
-  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
-  "bullets": [
-   "Brent lag bei 110,74 $ je Barrel und blieb damit sehr teuer."
-  ],
-  "implication": "Negativ: Der Kostendruck hält an.",
-  "sources": [
-   {
-    "name": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/energy/articles/current-price-oil-october-21-120010312.html"
-   }
-  ]
- },
- {
-  "date": "2026-10-22",
-  "status": "ok",
-  "class": 1,
-  "retro": true,
-  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
-  "bullets": [
-   "Die Pkw-Zulassungen in Europa (EU, EFTA, UK) stiegen im September um 10,2 % (ACEA)."
-  ],
-  "implication": "Positiv: robuste Nachfrage in Europa.",
-  "sources": [
-   {
-    "name": "Il Sole 24 Ore",
-    "url": "https://en.ilsole24ore.com/art/cars-europe-acea-102-per-cent-registrations-in-september-63-per-cent-since-the-start-of-the-year-AJDWw4qB"
-   }
-  ]
- },
- {
-  "date": "2026-10-23",
-  "status": "ok",
-  "class": -1,
-  "retro": true,
-  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
-  "bullets": [
-   "Der Einkaufsmanagerindex der Eurozone fiel im Oktober auf 51,9 (September: 53,1)."
-  ],
-  "implication": "Leicht negativ: Wachstum verliert an Tempo, Kosten steigen.",
-  "sources": [
-   {
-    "name": "Reuters (via US News)",
-    "url": "https://money.usnews.com/investing/news/articles/2026-10-23/euro-zone-growth-slows-to-4-month-low-amid-rising-costs-and-french-turmoil-pmi-shows"
-   }
-  ]
- },
- {
-  "date": "2026-10-26",
-  "status": "ok",
-  "class": -1,
-  "retro": true,
-  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
-  "bullets": [
-   "Der Verband CPCA hatte am 23.10. für Chinas NEV-Einzelhandel im Oktober −16,5 % erwartet."
-  ],
-  "implication": "Leicht negativ: Chinas Automarkt bleibt schwach (Prognose).",
-  "sources": [
-   {
-    "name": "CnEVPost",
-    "url": "https://cnevpost.com/2026/11/04/china-oct-nev-retail-preliminary-cpca/"
-   }
-  ]
- },
- {
-  "date": "2026-10-27",
-  "status": "keine_belastbaren_quellen",
-  "class": null,
-  "retro": true,
-  "note": "In der rückwirkenden Suche keine passende Meldung zu diesem Tag gefunden.",
-  "sources": []
- },
- {
-  "date": "2026-10-28",
-  "status": "ok",
-  "class": -1,
-  "retro": true,
-  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
-  "bullets": [
-   "Die US-Notenbank ließ den Leitzins bei 3,75–4,00 %.",
-   "CPCA erwartet für 2026 in China rund 22 % weniger Pkw-Verkäufe."
-  ],
-  "implication": "Negativ: Die China-Prognose wiegt schwerer als die Zinspause.",
-  "sources": [
-   {
-    "name": "Federal Reserve",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a1.htm"
-   },
-   {
-    "name": "MarketScale",
-    "url": "https://www.marketscale.com/industries/transportation/chinas-car-market-heads-for-a-22-percent-drop-in-2026-with-only-a-2-percent-rebound-seen-for-2027"
-   }
-  ]
- },
- {
-  "date": "2026-10-29",
-  "status": "ok",
-  "class": -1,
-  "retro": true,
-  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
-  "bullets": [
-   "Die EZB ließ die Zinsen unverändert und warnte vor Inflations- und Wachstumsrisiken durch Energie."
-  ],
-  "implication": "Leicht negativ: Zins- und Konjunkturrisiko in Europa.",
-  "sources": [
-   {
-    "name": "EZB",
-    "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html"
-   }
-  ]
- },
- {
-  "date": "2026-10-30",
-  "status": "ok",
-  "class": -1,
-  "retro": true,
-  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
-  "bullets": [
-   "Brent schloss im auslaufenden Dezember-Kontrakt bei 117,64 $, dem höchsten Stand seit Ende April."
-  ],
-  "implication": "Negativ: starker Energiekostendruck.",
-  "sources": [
-   {
-    "name": "Global Oil Shock",
-    "url": "https://globaloilshock.com/en/glossary/brent/"
-   }
-  ]
- },
- {
-  "date": "2026-11-02",
-  "status": "ok",
-  "class": -1,
-  "retro": true,
-  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
-  "bullets": [
-   "Chinas offizieller Industrie-Einkaufsmanagerindex fiel im Oktober auf 49,3 (September: 50,1)."
-  ],
-  "implication": "Leicht negativ: Chinas Industrie schrumpft wieder.",
-  "sources": [
-   {
-    "name": "investingLive",
-    "url": "https://investinglive.com/news/china-s-factory-and-services-pmi-gauges-both-drop-below-50-as-fourth-quarter-starts-on-a-weak-note/"
-   }
-  ]
- },
- {
-  "date": "2026-11-03",
-  "status": "ok",
-  "class": -2,
-  "retro": true,
-  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
-  "bullets": [
-   "BMW gab die zweite Gewinnwarnung des Jahres aus: Auto-EBIT-Marge 2026 nur noch −0,5 bis +0,5 %."
-  ],
-  "implication": "Stark negativ: direkte Wirkung auf die Marge.",
-  "sources": [
-   {
-    "name": "France 24 (AFP)",
-    "url": "https://www.france24.com/en/live-news/20261103-bmw-issues-second-profit-warning-in-a-year"
-   }
-  ]
- },
- {
-  "date": "2026-11-04",
-  "status": "ok",
-  "class": -2,
-  "retro": true,
-  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
-  "bullets": [
-   "BMWs Vorsteuergewinn im 3. Quartal sank um 11 %, der Umsatz um fast 6 %."
-  ],
-  "implication": "Stark negativ: Die Quartalszahlen bestätigen den Druck.",
-  "sources": [
-   {
-    "name": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/bmw-profits-fall-carmaker-warns-100121581.html"
-   }
-  ]
- },
- {
-  "date": "2026-11-05",
-  "status": "ok",
-  "class": 1,
-  "retro": true,
-  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
-  "bullets": [
-   "Der deutsche Industrie-Auftragseingang stieg im September um 4,4 %."
-  ],
-  "implication": "Positiv: Erholungssignal für die Industrie.",
-  "sources": [
-   {
-    "name": "Destatis",
-    "url": "https://www.destatis.de/EN/Press/2026/11/PE26_385_421.html"
-   }
-  ]
- },
- {
-  "date": "2026-11-06",
-  "status": "ok",
-  "class": 0,
-  "retro": true,
-  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
-  "bullets": [
-   "Die deutsche Industrieproduktion stieg im September um 0,7 %."
-  ],
-  "implication": "Neutral: nur moderate Erholung.",
-  "sources": [
-   {
-    "name": "Destatis",
-    "url": "https://www.destatis.de/EN/Themes/Economic-Sectors-Enterprises/Industry-Manufacturing/_node.html"
-   }
-  ]
- },
- {
-  "date": "2026-11-09",
-  "status": "ok",
-  "class": -1,
-  "retro": true,
-  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
-  "bullets": [
-   "Chinas Erzeugerpreise stiegen im Oktober um 5,7 %, die Verbraucherpreise nur um 0,7 %."
-  ],
-  "implication": "Leicht negativ: Kostendruck bei schwacher Konsumnachfrage.",
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/09/china-wholesale-inflation-rises-consumer.html"
-   }
-  ]
- },
- {
-  "date": "2026-11-10",
-  "status": "ok",
-  "class": -1,
-  "retro": true,
-  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
-  "bullets": [
-   "Chinas Pkw-Einzelhandel fiel im Oktober um 27,1 %, die Exporte stiegen um 68,5 % (CPCA)."
-  ],
-  "implication": "Negativ: schwacher Heimatmarkt und mehr chinesische Konkurrenz im Ausland.",
-  "sources": [
-   {
-    "name": "Caixin Global",
-    "url": "https://www.caixinglobal.com/2026-11-10/chinas-passenger-car-sales-fall-27-as-exports-rise-69-102503237.html"
-   }
-  ]
- },
- {
-  "date": "2026-11-11",
-  "status": "ok",
-  "class": -1,
-  "retro": true,
-  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
-  "bullets": [
-   "Die US-Verbraucherpreise stiegen im Oktober um 0,4 % zum Vormonat, mehr als erwartet."
-  ],
-  "implication": "Leicht negativ: Zinsrisiko in den USA.",
-  "sources": [
-   {
-    "name": "StockInvest",
-    "url": "https://stockinvest.us/digest/digest-us-cpi-october-2026-results-2026-11-10"
-   }
-  ]
- },
- {
-  "date": "2026-11-12",
-  "status": "ok",
-  "class": -1,
-  "retro": true,
-  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
-  "bullets": [
-   "Brent stieg um 3,3 % auf 95,82 $ nach gemeldeten Angriffen auf saudische Energieanlagen."
-  ],
-  "implication": "Negativ: Energie- und Lieferrisiko.",
-  "sources": [
-   {
-    "name": "The Nation",
-    "url": "https://www.nationthailand.com/news/world/40073442"
-   }
-  ]
- },
- {
-  "date": "2026-11-13",
-  "status": "ok",
-  "class": -1,
-  "retro": true,
-  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
-  "bullets": [
-   "Brent hielt sich nahe 96 $; die Aussicht auf ein schnelles US-Iran-Abkommen schwand."
-  ],
-  "implication": "Leicht negativ: Das Energierisiko bleibt.",
-  "sources": [
-   {
-    "name": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-12/latest-oil-market-news-and-analysis-for-nov-13"
-   }
-  ]
- },
- {
-  "date": "2026-11-16",
-  "status": "ok",
-  "class": -1,
-  "retro": true,
-  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
-  "bullets": [
-   "Chinas Einzelhandel wuchs im Oktober nur um 0,4 %, die Industrieproduktion um 4,8 %, beides unter den Erwartungen."
-  ],
-  "implication": "Negativ: Chinas Abschwächung vertieft sich.",
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/16/china-retail-sales-october-industrial-output-investment.html"
-   }
-  ]
- },
- {
-  "date": "2026-11-17",
-  "status": "ok",
-  "class": 0,
-  "retro": true,
-  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
-  "bullets": [
-   "Brent lag am Morgen bei 94,94 $, 1,74 $ unter dem Vortag, aber rund 30 $ über dem Vorjahr."
-  ],
-  "implication": "Neutral: leichte Entspannung bei weiter hohem Ölpreis.",
-  "sources": [
-   {
-    "name": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/energy/articles/current-price-oil-november-17-133000868.html"
-   }
-  ],
-  "liveStatus": "keine_belastbaren_quellen",
-  "liveNote": "Geprüft wurden Suchen zu BMW/Zöllen/China, EZB/Inflation/Ölpreis und chinesischen Konjunkturdaten. Die Treffer stammten überwiegend von 2025 oder aus nicht zugelassenen Quellen (Aggregatoren, FX-Blogs); es wurde keine aktuelle Primärquelle von heute oder den letzten 1–2 Tagen abgerufen, daher keine Ableitung."
- },
- {
-  "date": "2026-11-18",
-  "status": "ok",
-  "class": -1,
-  "retro": true,
-  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
-  "bullets": [
-   "Chinas Pkw-Einzelhandel lag vom 1. bis 15.11. um 25 % unter dem Vorjahr (CPCA)."
-  ],
-  "implication": "Negativ: anhaltend schwache Nachfrage im Kernmarkt China.",
-  "sources": [
-   {
-    "name": "Gasgoo",
-    "url": "https://autonews.gasgoo.com/articles/news/mid-november-sees-year-end-sales-push-fail-to-revive-chinas-auto-market-2123393524082585600"
-   }
-  ],
-  "liveStatus": "keine_belastbaren_quellen",
-  "liveNote": "Geprüft wurden BMW-Nachrichten, Euroraum-Inflation/EZB und China-Autoabsatz/EU-Zölle. Abrufbar war nur die BMW-Pressemitteilung vom 4. November (zu alt); die Quellen von heute (Reuters Breakingviews) und CNBC waren nicht abrufbar, übrige Treffer waren Aggregatoren oder ohne verifizierbares Datum – daher keine Ableitung."
- },
- {
-  "date": "2026-11-19",
-  "status": "ok",
-  "class": -1,
-  "retro": true,
-  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
-  "bullets": [
-   "CPCA erwartet für November in China rund 1,63 Mio. verkaufte Pkw, davon über 70 % mit neuen Antrieben."
-  ],
-  "implication": "Leicht negativ: Der Markt bleibt schwach (Prognose).",
-  "sources": [
-   {
-    "name": "CnEVPost",
-    "url": "https://cnevpost.com/2026/11/19/cpca-estimates-china-nov-nev-retail-1-15-million/"
-   }
-  ],
-  "liveStatus": "keine_belastbaren_quellen",
-  "liveNote": "Geprüft wurden BMW-Nachrichten, EZB/Euroraum-Inflation, China-Autoabsatz/EU-Handel sowie US-Zölle/Fed/Ölpreis. Die Suchtreffer waren überwiegend Aggregatoren, ältere Artikel (Oktober 2026 oder früher) oder ohne verifizierbares Datum von heute/gestern; Primärquellen konnten nicht abgerufen werden – daher keine Ableitung."
- },
- {
-  "date": "2026-11-20",
-  "status": "ok",
-  "class": 1,
-  "retro": true,
-  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
-  "bullets": [
-   "BMW meldete den Start der Serienproduktion des vollelektrischen iX4 im Werk Debrecen."
-  ],
-  "implication": "Positiv: Ausbau des Elektro-Angebots.",
-  "sources": [
-   {
-    "name": "BMW Group Newsroom",
-    "url": "https://newsroom.bmwgroup.com/global/de/"
-   }
-  ],
-  "liveStatus": "keine_belastbaren_quellen",
-  "liveNote": "Geprüft wurden Weltwirtschaft/Märkte, EZB/Zinsen, China-Autos/Zölle und BMW-Meldungen. Bloomberg und CNBC waren nicht abrufbar, offizielle Seiten (EZB, BMW Press Club, Destatis) wurden blockiert, die einzige lesbare Meldung von heute (BMWBLOG zu US-Zöllen) ist keine zugelassene Quelle; Reuters-Texte waren älter als 1–2 Tage."
- },
- {
-  "date": "2026-11-23",
-  "status": "ok",
-  "class": 1,
-  "retro": true,
-  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
-  "bullets": [
-   "Der Einkaufsmanagerindex der Eurozone blieb im November bei 51,7; Deutschland stieg auf 55,0, Frankreich lag bei 46,2."
-  ],
-  "implication": "Leicht positiv: starke Dynamik in Deutschland, Schwäche in Frankreich.",
-  "sources": [
-   {
-    "name": "S&P Global",
-    "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/11/steady-eurozone-flash-pmi-masks-widening-growth-disparities"
-   },
-   {
-    "name": "MLQ",
-    "url": "https://mlq.ai/news/flash-pmis-germanys-growth-hits-a-56-month-high-as-france-slumps-and-the-euro-zone-holds-steady/"
-   }
-  ],
-  "liveStatus": "keine_belastbaren_quellen",
-  "liveNote": "Geprüft wurden Suchen zu BMW/Zöllen/China, EZB/Euroraum und US-China-Handel/Seltene Erden. Die Treffer waren überwiegend ältere Berichte (u. a. 09.11.2026 und 2025) oder Übersichtsseiten ohne abrufbaren Inhalt von heute; eine belastbare, tagesaktuelle Ableitung aus mindestens 2 zugelassenen Quellen war nicht möglich."
- },
- {
-  "date": "2026-11-24",
-  "status": "ok",
-  "class": 1,
-  "retro": true,
-  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
-  "bullets": [
-   "Die Pkw-Zulassungen in Europa (EU, EFTA, UK) stiegen im Oktober um 3,4 % (ACEA).",
-   "Der ifo-Geschäftsklimaindex stieg von 90,1 auf 90,6."
-  ],
-  "implication": "Positiv: Nachfrage und Stimmung in Europa verbessern sich.",
-  "sources": [
-   {
-    "name": "Yahoo Finance (ACEA)",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/europe-car-registrations-rise-3-055350520.html"
-   },
-   {
-    "name": "RTÉ (ifo)",
-    "url": "https://www.rte.ie/news/business/2026/1124/1600420-german-ifo-index/"
-   }
-  ],
-  "liveStatus": "keine_belastbaren_quellen",
-  "liveNote": "Geprüft wurden Suchen zu BMW/Zöllen/China, EZB/Euroraum-Inflation und US-China-Handel. Die Treffer stammten überwiegend von Aggregatoren oder waren älter, und der Abruf der Primärquellen (Eurostat, EZB) war in diesem Lauf nicht möglich; eine belastbare Ableitung aus mindestens 2 zugelassenen Quellen war daher nicht möglich."
- },
- {
-  "date": "2026-11-25",
-  "status": "ok",
-  "class": -1,
-  "retro": true,
-  "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
-  "bullets": [
-   "Die US-Regierung schlug neue Zölle von bis zu 20 % unter anderem gegen die EU und China vor.",
-   "Laut US-Regierung kommen sie nicht auf die bestehenden Autozölle obendrauf."
-  ],
-  "implication": "Leicht negativ: höheres Handelskonflikt-Risiko, Autos nicht direkt zusätzlich belastet.",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/americas/20261125-trump-announces-new-tariffs-eu-china-despite-us-midterms-defeat"
-   }
-  ],
-  "liveStatus": "keine_belastbaren_quellen",
-  "liveNote": "Geprüft wurden Suchen zu BMW/Zöllen/China, EZB/Euroraum-Inflation, US-China-Handel sowie Öl/Dollar/Fed. Die Treffer waren überwiegend älter (2018–2025) oder stammten von Aggregatoren statt aus zugelassenen Primärquellen; eine tagesaktuelle Ableitung aus mindestens 2 belastbaren Quellen war daher nicht möglich."
- },
- {
-  "date": "2026-11-26",
-  "status": "ok",
-  "bullets": [
-   "US-PCE-Inflation lag im Oktober bei 3,8 % zum Vorjahr, ohne Energie und Nahrungsmittel bei 3,3 % (BEA, 25.11.).",
-   "Die realen US-Konsumausgaben stagnierten im Oktober (−5,8 Mrd. $, weniger als 0,1 %).",
-   "EU-Pkw-Neuzulassungen stiegen im Oktober um 2,6 % auf 939.447, der BEV-Anteil liegt Jan.–Okt. bei 23,4 % (ACEA).",
-   "BMW Group legte in der EU im Oktober um 4,1 % auf 69.311 Einheiten zu (Anteil 7,4 %), MINI um 8,7 %."
-  ],
-  "implication": "Eher neutral: Solide EU-Zulassungen und leichte Anteilsgewinne stützen BMW in Europa, während hartnäckige US-Inflation bei schwachem Realkonsum das Risiko höherer Zinsen und einer schwächeren US-Nachfrage erhöht.",
-  "sources": [
-   {
-    "name": "US BEA",
-    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026"
-   },
-   {
-    "name": "ACEA",
-    "url": "https://www.acea.auto/files/Press_release_car_registrations_October_2026.pdf"
-   }
-  ],
-  "class": 0,
-  "classifiedBy": "nachträglich (Claude, 2026-12-03)"
- },
- {
-  "date": "2026-11-27",
-  "status": "ok",
-  "bullets": [
-   "Chinas Industriegewinne stiegen im Oktober um 20,1 % zum Vorjahr (September: +14,4 %), Januar–Oktober um 16 % (NBS, via Reuters).",
-   "Die Erholung ist laut Reuters ungleich verteilt: Gewinne in Computer-, Telekom- und Elektronikfertigung verdoppelten sich in zehn Monaten, die Möbelherstellung fiel um 52,4 %.",
-   "Brent stieg am 27.11. um 0,95 % auf 97,49 $ je Barrel nach Angriffen auf saudische Energieinfrastruktur und Tanker in der Straße von Hormus.",
-   "Am Sonntag tagt die OPEC+, Brent steuert auf den ersten Wochengewinn im November zu."
-  ],
-  "implication": "Eher leicht negativ: Chinas Gewinnplus ist elektroniklastig und kein klares Signal für die Pkw-Nachfrage, während ein Ölpreis nahe 100 $ Energie-, Logistik- und Konsumrisiken für BMW erhöht.",
-  "sources": [
-   {
-    "name": "Reuters (via WKZO)",
-    "url": "https://wkzo.com/2026/11/26/chinas-industrial-firms-post-faster-profit-growth-as-recovery-remains-uneven/"
-   },
-   {
-    "name": "The National",
-    "url": "https://www.thenationalnews.com/business/energy/2026/11/27/oil-set-to-post-weekly-gain-as-middle-east-attacks-stoke-supply-concerns/"
-   }
-  ],
-  "class": -1,
-  "classifiedBy": "nachträglich (Claude, 2026-12-03)"
- },
- {
-  "date": "2026-11-30",
-  "status": "ok",
-  "bullets": [
-   "Chinas offizieller Einkaufsmanagerindex (NBS) stieg im November nur um 0,1 Punkte auf 49,4 und blieb unter der Wachstumsschwelle; Neuaufträge stagnierten bei 49,4 (Xinhua).",
-   "Die Inflation in großen Bundesländern sank im November, etwa in Bayern auf 2,6 % (Oktober: 2,8 %); von Reuters befragte Ökonomen erwarten bundesweit 2,7 %.",
-   "Für den Euroraum erwartet die Reuters-Umfrage einen Inflationsrückgang auf 3,9 % (Oktober: 4,0 %).",
-   "Die OPEC+ vertagte am 30.11. die Entscheidung über neue Förderkapazitäts-Basiswerte auf spätestens 6. Juni 2027 (AFP)."
-  ],
-  "implication": "Die schwache Nachfrage in China belastet BMWs Absatz dort weiter, leicht nachlassender Preisdruck in Europa stützt Zinsumfeld und Kaufkraft, die Ölpreisunsicherheit bleibt – insgesamt neutral bis eher negativ.",
-  "sources": [
-   {
-    "name": "Xinhua (NBS-Daten)",
-    "url": "https://english.news.cn/20261130/5f3147c901934251aca69d1b2bc6f863/c.html"
-   },
-   {
-    "name": "Reuters (via KFGO)",
-    "url": "https://kfgo.com/2026/11/30/inflation-dips-in-key-german-states-in-november-pointing-to-national-fall/"
-   },
-   {
-    "name": "AFP (via Malay Mail)",
-    "url": "https://www.malaymail.com/news/money/2026/11/30/opec-defers-contentious-capacity-decision-as-oil-market-uncertainty-persists/245396"
-   }
-  ],
-  "class": -1,
-  "classifiedBy": "nachträglich (Claude, 2026-12-03)"
- },
- {
-  "date": "2026-12-01",
-  "status": "ok",
-  "bullets": [
-   "Der Einkaufsmanagerindex der Euroraum-Industrie stieg im November auf 53,0 (Oktober: 52,7), ein 54-Monats-Hoch; Lieferzeiten sind so lang wie seit Mai nicht (Reuters).",
-   "Für die Euroraum-Inflation im November werden laut Reuters 3,9 % erwartet; eine Reuters-Umfrage sieht im Dezember eine letzte Zinserhöhung der EZB.",
-   "Die Märkte halten eine Zinserhöhung der Fed am 9. Dezember für sicher; die 10-jährige US-Rendite stieg auf bis zu 4,98 %, der Euro notierte bei 1,0915 Dollar (Reuters).",
-   "Ford beendet bis Juni 2028 die Autoproduktion in Köln, rund 2.300 Stellen fallen weg (Handelsblatt)."
-  ],
-  "implication": "Für BMW eher neutral bis leicht negativ: Die robuste Euroraum-Industrie stützt die Nachfrage, steigende Zinsen, Lieferengpässe und Kostendruck in Europa belasten jedoch Finanzierung und Marge.",
-  "sources": [
-   {
-    "name": "Reuters (via WHTC)",
-    "url": "https://whtc.com/2026/12/01/euro-zone-manufacturing-growth-at-4-1-2-year-high-in-november-but-supply-strains-push-up-prices-pmi-shows/"
-   },
-   {
-    "name": "Reuters (via MarketScreener)",
-    "url": "https://www.marketscreener.com/news/stocks-start-december-higher-as-dollar-eases-fed-and-ai-in-focus-ce7851dfda8af621"
-   },
-   {
-    "name": "Handelsblatt",
-    "url": "https://handelsblatt.com/unternehmen/industrie/ford-autobauer-beendet-fahrzeugbau-in-koeln/100273982.html"
-   }
-  ],
-  "class": -1,
-  "classifiedBy": "nachträglich (Claude, 2026-12-03)"
- },
- {
-  "date": "2026-12-02",
-  "status": "keine_belastbaren_quellen",
-  "note": "Geprüft wurden Euroraum-Inflation (Eurostat-Flash), Fed/EZB/Dollar sowie Zölle und Autoabsatz in Europa/China; die Suche lieferte keine Treffer von heute oder gestern aus Reuters, Bloomberg, FT, Handelsblatt, Eurostat oder Verbänden mit abrufbarem Inhalt, nur ältere Artikel und Vorschauen.",
-  "sources": [],
-  "class": null
- },
- {
-  "date": "2026-12-03",
-  "status": "ok",
-  "bullets": [
-   "Die Euroraum-Inflation sank im November von 4,0 % auf 3,7 %, dennoch wird für den 17. Dezember die dritte EZB-Zinserhöhung des Jahres erwartet.",
-   "Brent notiert laut AP bei 94,71 Dollar je Barrel, gegenüber rund 72 Dollar vor Beginn des Iran-Kriegs; ein dauerhaftes US-Iran-Abkommen fehlt.",
-   "In Deutschland stiegen die Pkw-Neuzulassungen im November um 4,4 %, die reiner Elektroautos um 78,3 % auf 38 % Marktanteil."
-  ],
-  "implication": "Für BMW eher negativ: Zins- und Energiekostenrisiken dürften Nachfrage und Marge belasten, während der deutsche E-Auto-Boom eine Absatzchance bietet.",
-  "sources": [
-   {
-    "name": "Reuters (via Global Banking & Finance Review)",
-    "url": "https://www.globalbankingandfinance.com/euro-zone-inflation-eases-december-rate-hike-still-likely/"
-   },
-   {
-    "name": "AP (via CP24)",
-    "url": "https://www.cp24.com/news/money/2026/12/03/world-stocks-are-mostly-higher-as-the-nvidia-inquiry-widens-in-the-us/"
-   },
-   {
-    "name": "VDIK",
-    "url": "https://www.vdik.de/2026/vdik-elektroautos-erreichen-im-november-neuen-rekordmarktanteil/"
-   }
-  ],
-  "class": -1,
-  "classifiedBy": "nachträglich (Claude, 2026-12-03)"
- },
+  {
+    "date": "2026-10-01",
+    "status": "ok",
+    "class": -1,
+    "retro": true,
+    "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+    "bullets": [
+      "Brent schloss mehr als 4 $ höher, nachdem China die Ölprodukt-Exporte ausgesetzt hatte.",
+      "Die deutsche Inflation stieg im September auf 3,3 % (August: 2,9 %)."
+    ],
+    "implication": "Negativ: Energie- und Inflationsdruck belasten Kosten und Kaufkraft.",
+    "sources": [
+      {
+        "name": "The Edge (Öl)",
+        "url": "https://theedgemalaysia.com/node/820270"
+      },
+      {
+        "name": "The Edge (Inflation)",
+        "url": "https://theedgemalaysia.com/node/819968"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-02",
+    "status": "ok",
+    "class": -1,
+    "retro": true,
+    "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+    "bullets": [
+      "Die Euroraum-Inflation sprang im September auf 3,8 % (August: 3,2 %), Energie erklärt knapp die Hälfte."
+    ],
+    "implication": "Negativ: höheres Zinsrisiko und schwächere Kaufkraft in Europa.",
+    "sources": [
+      {
+        "name": "Euronews",
+        "url": "https://www.euronews.com/2026/10/02/eurozone-inflation-spikes-to-38-is-your-country-on-the-worst-list"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-05",
+    "status": "ok",
+    "class": -1,
+    "retro": true,
+    "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+    "bullets": [
+      "Brent lag am Morgen (US-Ostküste) bei 105,81 $ je Barrel, 2,44 $ über dem Vortag."
+    ],
+    "implication": "Negativ: teure Energie belastet Logistik, Produktion und Nachfrage.",
+    "sources": [
+      {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/energy/articles/current-price-oil-october-5-111535623.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-06",
+    "status": "ok",
+    "class": -1,
+    "retro": true,
+    "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+    "bullets": [
+      "Der deutsche Industrie-Auftragseingang fiel im August um 10,6 % zum Vormonat, ohne Großaufträge um 0,1 %."
+    ],
+    "implication": "Leicht negativ: schwaches Industriesignal, stark von Großaufträgen verzerrt.",
+    "sources": [
+      {
+        "name": "Destatis",
+        "url": "https://www.destatis.de/EN/Press/2026/10/PE26_354_421.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-07",
+    "status": "ok",
+    "class": 0,
+    "retro": true,
+    "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+    "bullets": [
+      "Die deutsche Industrieproduktion stieg im August um 2,0 %, die Autoproduktion sank laut Destatis-Auswertung um 5,4 %."
+    ],
+    "implication": "Neutral: Erholung der Industrie, aber nicht im Automobilbau.",
+    "sources": [
+      {
+        "name": "Admiral Markets (Destatis-Daten)",
+        "url": "https://admiralmarkets.com/analytics/traders-blog/germany-industrial-production-august-2026"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-08",
+    "status": "ok",
+    "class": -1,
+    "retro": true,
+    "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+    "bullets": [
+      "Brent stieg zeitweise um bis zu 5,7 %, nachdem der Iran Angriffe auf Tanker in der Straße von Hormus verstärkt hatte."
+    ],
+    "implication": "Negativ: Energie- und Lieferkettenrisiko steigt.",
+    "sources": [
+      {
+        "name": "Trading Economics",
+        "url": "https://tradingeconomics.com/commodity/brent-crude-oil/news/590852"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-09",
+    "status": "ok",
+    "class": 1,
+    "retro": true,
+    "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+    "bullets": [
+      "EU und China verständigten sich bei Gesprächen am 8./9.10. auf weitere Zollgespräche und leichtere Exportlizenzen für Seltene Erden und Magnete."
+    ],
+    "implication": "Positiv: geringeres Risiko eines Handelskonflikts und von Materialengpässen.",
+    "sources": [
+      {
+        "name": "Brussels Times",
+        "url": "https://www.brusselstimes.com/2357552/eu-china-trade-talks-grapple-with-tariffs-rare-earths-and-export-controls"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-12",
+    "status": "ok",
+    "class": -1,
+    "retro": true,
+    "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+    "bullets": [
+      "Chinas Pkw-Einzelhandel fiel im September um 28 % zum Vorjahr auf 1,618 Mio. Fahrzeuge (CPCA)."
+    ],
+    "implication": "Negativ: BMWs wichtiger Markt China schrumpft deutlich.",
+    "sources": [
+      {
+        "name": "Gasgoo",
+        "url": "https://autonews.gasgoo.com/articles/news/chinas-september-passenger-vehicle-market-retail-sales-slump-exports-cushion-wholesale-decline-2109588895686942720"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-13",
+    "status": "ok",
+    "class": -2,
+    "retro": true,
+    "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+    "bullets": [
+      "BMW lieferte im 3. Quartal 6,3 % weniger aus, in China 24,8 % weniger.",
+      "Europa legte um 2,7 % und die USA um 2,5 % zu."
+    ],
+    "implication": "Stark negativ: Der Einbruch in China trifft Absatz und Marge direkt.",
+    "sources": [
+      {
+        "name": "Reuters (via US News)",
+        "url": "https://money.usnews.com/investing/news/articles/2026-10-13/bmw-deliveries-fall-6-3-in-third-quarter-as-china-sales-slump"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-14",
+    "status": "ok",
+    "class": -1,
+    "retro": true,
+    "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+    "bullets": [
+      "Die US-Inflation stieg im September auf 3,7 % (August: 3,4 %), mehr als erwartet.",
+      "Chinas Exporte wuchsen um 36,3 %, die Autoexporte um 56,3 %."
+    ],
+    "implication": "Negativ: Zinsrisiko in den USA und mehr Konkurrenz durch chinesische Autoexporte.",
+    "sources": [
+      {
+        "name": "CNN",
+        "url": "https://edition.cnn.com/2026/10/14/economy/us-cpi-inflation-september"
+      },
+      {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/10/14/chinas-exports-likely-grew-by-double-digits-in-september.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-15",
+    "status": "ok",
+    "class": -1,
+    "retro": true,
+    "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+    "bullets": [
+      "Am Vortag gemeldet: US-Inflation 3,7 %, chinesische Autoexporte +56,3 %."
+    ],
+    "implication": "Leicht negativ: Zins- und Wettbewerbsdruck bleiben.",
+    "sources": [
+      {
+        "name": "CNN",
+        "url": "https://edition.cnn.com/2026/10/14/economy/us-cpi-inflation-september"
+      },
+      {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/10/14/chinas-exports-likely-grew-by-double-digits-in-september.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-16",
+    "status": "ok",
+    "class": -1,
+    "retro": true,
+    "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+    "bullets": [
+      "Eurostat-Endwert: Euroraum-Inflation im September 3,8 %, Kernrate 2,5 %."
+    ],
+    "implication": "Negativ: Der Preisdruck ist bestätigt, das Zinsrisiko bleibt.",
+    "sources": [
+      {
+        "name": "Trading Economics",
+        "url": "https://tradingeconomics.com/euro-area/inflation-cpi/news/592744"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-19",
+    "status": "ok",
+    "class": -1,
+    "retro": true,
+    "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+    "bullets": [
+      "Chinas Wirtschaft wuchs im 3. Quartal um 4,5 %, Binnennachfrage und Immobilien blieben schwach."
+    ],
+    "implication": "Leicht negativ: schwache Nachfrage in einem Kernmarkt.",
+    "sources": [
+      {
+        "name": "FN News",
+        "url": "https://en.fnnews.com/news/202610191820411115"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-20",
+    "status": "ok",
+    "class": -1,
+    "retro": true,
+    "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+    "bullets": [
+      "Brent lag bei 112,85 $ je Barrel, 2,75 $ über dem Vortag."
+    ],
+    "implication": "Negativ: hohe Energie- und Logistikkosten.",
+    "sources": [
+      {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/energy/articles/current-price-oil-october-20-123000721.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-21",
+    "status": "ok",
+    "class": -1,
+    "retro": true,
+    "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+    "bullets": [
+      "Brent lag bei 110,74 $ je Barrel und blieb damit sehr teuer."
+    ],
+    "implication": "Negativ: Der Kostendruck hält an.",
+    "sources": [
+      {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/energy/articles/current-price-oil-october-21-120010312.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-22",
+    "status": "ok",
+    "class": 1,
+    "retro": true,
+    "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+    "bullets": [
+      "Die Pkw-Zulassungen in Europa (EU, EFTA, UK) stiegen im September um 10,2 % (ACEA)."
+    ],
+    "implication": "Positiv: robuste Nachfrage in Europa.",
+    "sources": [
+      {
+        "name": "Il Sole 24 Ore",
+        "url": "https://en.ilsole24ore.com/art/cars-europe-acea-102-per-cent-registrations-in-september-63-per-cent-since-the-start-of-the-year-AJDWw4qB"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-23",
+    "status": "ok",
+    "class": -1,
+    "retro": true,
+    "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+    "bullets": [
+      "Der Einkaufsmanagerindex der Eurozone fiel im Oktober auf 51,9 (September: 53,1)."
+    ],
+    "implication": "Leicht negativ: Wachstum verliert an Tempo, Kosten steigen.",
+    "sources": [
+      {
+        "name": "Reuters (via US News)",
+        "url": "https://money.usnews.com/investing/news/articles/2026-10-23/euro-zone-growth-slows-to-4-month-low-amid-rising-costs-and-french-turmoil-pmi-shows"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-26",
+    "status": "ok",
+    "class": -1,
+    "retro": true,
+    "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+    "bullets": [
+      "Der Verband CPCA hatte am 23.10. für Chinas NEV-Einzelhandel im Oktober −16,5 % erwartet."
+    ],
+    "implication": "Leicht negativ: Chinas Automarkt bleibt schwach (Prognose).",
+    "sources": [
+      {
+        "name": "CnEVPost",
+        "url": "https://cnevpost.com/2026/11/04/china-oct-nev-retail-preliminary-cpca/"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-27",
+    "status": "keine_belastbaren_quellen",
+    "class": null,
+    "retro": true,
+    "note": "In der rückwirkenden Suche keine passende Meldung zu diesem Tag gefunden.",
+    "sources": []
+  },
+  {
+    "date": "2026-10-28",
+    "status": "ok",
+    "class": -1,
+    "retro": true,
+    "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+    "bullets": [
+      "Die US-Notenbank ließ den Leitzins bei 3,75–4,00 %.",
+      "CPCA erwartet für 2026 in China rund 22 % weniger Pkw-Verkäufe."
+    ],
+    "implication": "Negativ: Die China-Prognose wiegt schwerer als die Zinspause.",
+    "sources": [
+      {
+        "name": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a1.htm"
+      },
+      {
+        "name": "MarketScale",
+        "url": "https://www.marketscale.com/industries/transportation/chinas-car-market-heads-for-a-22-percent-drop-in-2026-with-only-a-2-percent-rebound-seen-for-2027"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-29",
+    "status": "ok",
+    "class": -1,
+    "retro": true,
+    "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+    "bullets": [
+      "Die EZB ließ die Zinsen unverändert und warnte vor Inflations- und Wachstumsrisiken durch Energie."
+    ],
+    "implication": "Leicht negativ: Zins- und Konjunkturrisiko in Europa.",
+    "sources": [
+      {
+        "name": "EZB",
+        "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-30",
+    "status": "ok",
+    "class": -1,
+    "retro": true,
+    "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+    "bullets": [
+      "Brent schloss im auslaufenden Dezember-Kontrakt bei 117,64 $, dem höchsten Stand seit Ende April."
+    ],
+    "implication": "Negativ: starker Energiekostendruck.",
+    "sources": [
+      {
+        "name": "Global Oil Shock",
+        "url": "https://globaloilshock.com/en/glossary/brent/"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-02",
+    "status": "ok",
+    "class": -1,
+    "retro": true,
+    "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+    "bullets": [
+      "Chinas offizieller Industrie-Einkaufsmanagerindex fiel im Oktober auf 49,3 (September: 50,1)."
+    ],
+    "implication": "Leicht negativ: Chinas Industrie schrumpft wieder.",
+    "sources": [
+      {
+        "name": "investingLive",
+        "url": "https://investinglive.com/news/china-s-factory-and-services-pmi-gauges-both-drop-below-50-as-fourth-quarter-starts-on-a-weak-note/"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-03",
+    "status": "ok",
+    "class": -2,
+    "retro": true,
+    "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+    "bullets": [
+      "BMW gab die zweite Gewinnwarnung des Jahres aus: Auto-EBIT-Marge 2026 nur noch −0,5 bis +0,5 %."
+    ],
+    "implication": "Stark negativ: direkte Wirkung auf die Marge.",
+    "sources": [
+      {
+        "name": "France 24 (AFP)",
+        "url": "https://www.france24.com/en/live-news/20261103-bmw-issues-second-profit-warning-in-a-year"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-04",
+    "status": "ok",
+    "class": -2,
+    "retro": true,
+    "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+    "bullets": [
+      "BMWs Vorsteuergewinn im 3. Quartal sank um 11 %, der Umsatz um fast 6 %."
+    ],
+    "implication": "Stark negativ: Die Quartalszahlen bestätigen den Druck.",
+    "sources": [
+      {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/bmw-profits-fall-carmaker-warns-100121581.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-05",
+    "status": "ok",
+    "class": 1,
+    "retro": true,
+    "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+    "bullets": [
+      "Der deutsche Industrie-Auftragseingang stieg im September um 4,4 %."
+    ],
+    "implication": "Positiv: Erholungssignal für die Industrie.",
+    "sources": [
+      {
+        "name": "Destatis",
+        "url": "https://www.destatis.de/EN/Press/2026/11/PE26_385_421.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-06",
+    "status": "ok",
+    "class": 0,
+    "retro": true,
+    "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+    "bullets": [
+      "Die deutsche Industrieproduktion stieg im September um 0,7 %."
+    ],
+    "implication": "Neutral: nur moderate Erholung.",
+    "sources": [
+      {
+        "name": "Destatis",
+        "url": "https://www.destatis.de/EN/Themes/Economic-Sectors-Enterprises/Industry-Manufacturing/_node.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-09",
+    "status": "ok",
+    "class": -1,
+    "retro": true,
+    "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+    "bullets": [
+      "Chinas Erzeugerpreise stiegen im Oktober um 5,7 %, die Verbraucherpreise nur um 0,7 %."
+    ],
+    "implication": "Leicht negativ: Kostendruck bei schwacher Konsumnachfrage.",
+    "sources": [
+      {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/11/09/china-wholesale-inflation-rises-consumer.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-10",
+    "status": "ok",
+    "class": -1,
+    "retro": true,
+    "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+    "bullets": [
+      "Chinas Pkw-Einzelhandel fiel im Oktober um 27,1 %, die Exporte stiegen um 68,5 % (CPCA)."
+    ],
+    "implication": "Negativ: schwacher Heimatmarkt und mehr chinesische Konkurrenz im Ausland.",
+    "sources": [
+      {
+        "name": "Caixin Global",
+        "url": "https://www.caixinglobal.com/2026-11-10/chinas-passenger-car-sales-fall-27-as-exports-rise-69-102503237.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-11",
+    "status": "ok",
+    "class": -1,
+    "retro": true,
+    "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+    "bullets": [
+      "Die US-Verbraucherpreise stiegen im Oktober um 0,4 % zum Vormonat, mehr als erwartet."
+    ],
+    "implication": "Leicht negativ: Zinsrisiko in den USA.",
+    "sources": [
+      {
+        "name": "StockInvest",
+        "url": "https://stockinvest.us/digest/digest-us-cpi-october-2026-results-2026-11-10"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-12",
+    "status": "ok",
+    "class": -1,
+    "retro": true,
+    "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+    "bullets": [
+      "Brent stieg um 3,3 % auf 95,82 $ nach gemeldeten Angriffen auf saudische Energieanlagen."
+    ],
+    "implication": "Negativ: Energie- und Lieferrisiko.",
+    "sources": [
+      {
+        "name": "The Nation",
+        "url": "https://www.nationthailand.com/news/world/40073442"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-13",
+    "status": "ok",
+    "class": -1,
+    "retro": true,
+    "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+    "bullets": [
+      "Brent hielt sich nahe 96 $; die Aussicht auf ein schnelles US-Iran-Abkommen schwand."
+    ],
+    "implication": "Leicht negativ: Das Energierisiko bleibt.",
+    "sources": [
+      {
+        "name": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-12/latest-oil-market-news-and-analysis-for-nov-13"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-16",
+    "status": "ok",
+    "class": -1,
+    "retro": true,
+    "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+    "bullets": [
+      "Chinas Einzelhandel wuchs im Oktober nur um 0,4 %, die Industrieproduktion um 4,8 %, beides unter den Erwartungen."
+    ],
+    "implication": "Negativ: Chinas Abschwächung vertieft sich.",
+    "sources": [
+      {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/11/16/china-retail-sales-october-industrial-output-investment.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-17",
+    "status": "ok",
+    "class": 0,
+    "retro": true,
+    "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+    "bullets": [
+      "Brent lag am Morgen bei 94,94 $, 1,74 $ unter dem Vortag, aber rund 30 $ über dem Vorjahr."
+    ],
+    "implication": "Neutral: leichte Entspannung bei weiter hohem Ölpreis.",
+    "sources": [
+      {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/energy/articles/current-price-oil-november-17-133000868.html"
+      }
+    ],
+    "liveStatus": "keine_belastbaren_quellen",
+    "liveNote": "Geprüft wurden Suchen zu BMW/Zöllen/China, EZB/Inflation/Ölpreis und chinesischen Konjunkturdaten. Die Treffer stammten überwiegend von 2025 oder aus nicht zugelassenen Quellen (Aggregatoren, FX-Blogs); es wurde keine aktuelle Primärquelle von heute oder den letzten 1–2 Tagen abgerufen, daher keine Ableitung."
+  },
+  {
+    "date": "2026-11-18",
+    "status": "ok",
+    "class": -1,
+    "retro": true,
+    "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+    "bullets": [
+      "Chinas Pkw-Einzelhandel lag vom 1. bis 15.11. um 25 % unter dem Vorjahr (CPCA)."
+    ],
+    "implication": "Negativ: anhaltend schwache Nachfrage im Kernmarkt China.",
+    "sources": [
+      {
+        "name": "Gasgoo",
+        "url": "https://autonews.gasgoo.com/articles/news/mid-november-sees-year-end-sales-push-fail-to-revive-chinas-auto-market-2123393524082585600"
+      }
+    ],
+    "liveStatus": "keine_belastbaren_quellen",
+    "liveNote": "Geprüft wurden BMW-Nachrichten, Euroraum-Inflation/EZB und China-Autoabsatz/EU-Zölle. Abrufbar war nur die BMW-Pressemitteilung vom 4. November (zu alt); die Quellen von heute (Reuters Breakingviews) und CNBC waren nicht abrufbar, übrige Treffer waren Aggregatoren oder ohne verifizierbares Datum – daher keine Ableitung."
+  },
+  {
+    "date": "2026-11-19",
+    "status": "ok",
+    "class": -1,
+    "retro": true,
+    "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+    "bullets": [
+      "CPCA erwartet für November in China rund 1,63 Mio. verkaufte Pkw, davon über 70 % mit neuen Antrieben."
+    ],
+    "implication": "Leicht negativ: Der Markt bleibt schwach (Prognose).",
+    "sources": [
+      {
+        "name": "CnEVPost",
+        "url": "https://cnevpost.com/2026/11/19/cpca-estimates-china-nov-nev-retail-1-15-million/"
+      }
+    ],
+    "liveStatus": "keine_belastbaren_quellen",
+    "liveNote": "Geprüft wurden BMW-Nachrichten, EZB/Euroraum-Inflation, China-Autoabsatz/EU-Handel sowie US-Zölle/Fed/Ölpreis. Die Suchtreffer waren überwiegend Aggregatoren, ältere Artikel (Oktober 2026 oder früher) oder ohne verifizierbares Datum von heute/gestern; Primärquellen konnten nicht abgerufen werden – daher keine Ableitung."
+  },
+  {
+    "date": "2026-11-20",
+    "status": "ok",
+    "class": 1,
+    "retro": true,
+    "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+    "bullets": [
+      "BMW meldete den Start der Serienproduktion des vollelektrischen iX4 im Werk Debrecen."
+    ],
+    "implication": "Positiv: Ausbau des Elektro-Angebots.",
+    "sources": [
+      {
+        "name": "BMW Group Newsroom",
+        "url": "https://newsroom.bmwgroup.com/global/de/"
+      }
+    ],
+    "liveStatus": "keine_belastbaren_quellen",
+    "liveNote": "Geprüft wurden Weltwirtschaft/Märkte, EZB/Zinsen, China-Autos/Zölle und BMW-Meldungen. Bloomberg und CNBC waren nicht abrufbar, offizielle Seiten (EZB, BMW Press Club, Destatis) wurden blockiert, die einzige lesbare Meldung von heute (BMWBLOG zu US-Zöllen) ist keine zugelassene Quelle; Reuters-Texte waren älter als 1–2 Tage."
+  },
+  {
+    "date": "2026-11-23",
+    "status": "ok",
+    "class": 1,
+    "retro": true,
+    "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+    "bullets": [
+      "Der Einkaufsmanagerindex der Eurozone blieb im November bei 51,7; Deutschland stieg auf 55,0, Frankreich lag bei 46,2."
+    ],
+    "implication": "Leicht positiv: starke Dynamik in Deutschland, Schwäche in Frankreich.",
+    "sources": [
+      {
+        "name": "S&P Global",
+        "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/11/steady-eurozone-flash-pmi-masks-widening-growth-disparities"
+      },
+      {
+        "name": "MLQ",
+        "url": "https://mlq.ai/news/flash-pmis-germanys-growth-hits-a-56-month-high-as-france-slumps-and-the-euro-zone-holds-steady/"
+      }
+    ],
+    "liveStatus": "keine_belastbaren_quellen",
+    "liveNote": "Geprüft wurden Suchen zu BMW/Zöllen/China, EZB/Euroraum und US-China-Handel/Seltene Erden. Die Treffer waren überwiegend ältere Berichte (u. a. 09.11.2026 und 2025) oder Übersichtsseiten ohne abrufbaren Inhalt von heute; eine belastbare, tagesaktuelle Ableitung aus mindestens 2 zugelassenen Quellen war nicht möglich."
+  },
+  {
+    "date": "2026-11-24",
+    "status": "ok",
+    "class": 1,
+    "retro": true,
+    "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+    "bullets": [
+      "Die Pkw-Zulassungen in Europa (EU, EFTA, UK) stiegen im Oktober um 3,4 % (ACEA).",
+      "Der ifo-Geschäftsklimaindex stieg von 90,1 auf 90,6."
+    ],
+    "implication": "Positiv: Nachfrage und Stimmung in Europa verbessern sich.",
+    "sources": [
+      {
+        "name": "Yahoo Finance (ACEA)",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/europe-car-registrations-rise-3-055350520.html"
+      },
+      {
+        "name": "RTÉ (ifo)",
+        "url": "https://www.rte.ie/news/business/2026/1124/1600420-german-ifo-index/"
+      }
+    ],
+    "liveStatus": "keine_belastbaren_quellen",
+    "liveNote": "Geprüft wurden Suchen zu BMW/Zöllen/China, EZB/Euroraum-Inflation und US-China-Handel. Die Treffer stammten überwiegend von Aggregatoren oder waren älter, und der Abruf der Primärquellen (Eurostat, EZB) war in diesem Lauf nicht möglich; eine belastbare Ableitung aus mindestens 2 zugelassenen Quellen war daher nicht möglich."
+  },
+  {
+    "date": "2026-11-25",
+    "status": "ok",
+    "class": -1,
+    "retro": true,
+    "classifiedBy": "rückwirkend recherchiert (Claude, 2026-12-03)",
+    "bullets": [
+      "Die US-Regierung schlug neue Zölle von bis zu 20 % unter anderem gegen die EU und China vor.",
+      "Laut US-Regierung kommen sie nicht auf die bestehenden Autozölle obendrauf."
+    ],
+    "implication": "Leicht negativ: höheres Handelskonflikt-Risiko, Autos nicht direkt zusätzlich belastet.",
+    "sources": [
+      {
+        "name": "France 24",
+        "url": "https://www.france24.com/en/americas/20261125-trump-announces-new-tariffs-eu-china-despite-us-midterms-defeat"
+      }
+    ],
+    "liveStatus": "keine_belastbaren_quellen",
+    "liveNote": "Geprüft wurden Suchen zu BMW/Zöllen/China, EZB/Euroraum-Inflation, US-China-Handel sowie Öl/Dollar/Fed. Die Treffer waren überwiegend älter (2018–2025) oder stammten von Aggregatoren statt aus zugelassenen Primärquellen; eine tagesaktuelle Ableitung aus mindestens 2 belastbaren Quellen war daher nicht möglich."
+  },
+  {
+    "date": "2026-11-26",
+    "status": "ok",
+    "bullets": [
+      "US-PCE-Inflation lag im Oktober bei 3,8 % zum Vorjahr, ohne Energie und Nahrungsmittel bei 3,3 % (BEA, 25.11.).",
+      "Die realen US-Konsumausgaben stagnierten im Oktober (−5,8 Mrd. $, weniger als 0,1 %).",
+      "EU-Pkw-Neuzulassungen stiegen im Oktober um 2,6 % auf 939.447, der BEV-Anteil liegt Jan.–Okt. bei 23,4 % (ACEA).",
+      "BMW Group legte in der EU im Oktober um 4,1 % auf 69.311 Einheiten zu (Anteil 7,4 %), MINI um 8,7 %."
+    ],
+    "implication": "Eher neutral: Solide EU-Zulassungen und leichte Anteilsgewinne stützen BMW in Europa, während hartnäckige US-Inflation bei schwachem Realkonsum das Risiko höherer Zinsen und einer schwächeren US-Nachfrage erhöht.",
+    "sources": [
+      {
+        "name": "US BEA",
+        "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026"
+      },
+      {
+        "name": "ACEA",
+        "url": "https://www.acea.auto/files/Press_release_car_registrations_October_2026.pdf"
+      }
+    ],
+    "class": 0,
+    "classifiedBy": "nachträglich (Claude, 2026-12-03)"
+  },
+  {
+    "date": "2026-11-27",
+    "status": "ok",
+    "bullets": [
+      "Chinas Industriegewinne stiegen im Oktober um 20,1 % zum Vorjahr (September: +14,4 %), Januar–Oktober um 16 % (NBS, via Reuters).",
+      "Die Erholung ist laut Reuters ungleich verteilt: Gewinne in Computer-, Telekom- und Elektronikfertigung verdoppelten sich in zehn Monaten, die Möbelherstellung fiel um 52,4 %.",
+      "Brent stieg am 27.11. um 0,95 % auf 97,49 $ je Barrel nach Angriffen auf saudische Energieinfrastruktur und Tanker in der Straße von Hormus.",
+      "Am Sonntag tagt die OPEC+, Brent steuert auf den ersten Wochengewinn im November zu."
+    ],
+    "implication": "Eher leicht negativ: Chinas Gewinnplus ist elektroniklastig und kein klares Signal für die Pkw-Nachfrage, während ein Ölpreis nahe 100 $ Energie-, Logistik- und Konsumrisiken für BMW erhöht.",
+    "sources": [
+      {
+        "name": "Reuters (via WKZO)",
+        "url": "https://wkzo.com/2026/11/26/chinas-industrial-firms-post-faster-profit-growth-as-recovery-remains-uneven/"
+      },
+      {
+        "name": "The National",
+        "url": "https://www.thenationalnews.com/business/energy/2026/11/27/oil-set-to-post-weekly-gain-as-middle-east-attacks-stoke-supply-concerns/"
+      }
+    ],
+    "class": -1,
+    "classifiedBy": "nachträglich (Claude, 2026-12-03)"
+  },
+  {
+    "date": "2026-11-30",
+    "status": "ok",
+    "bullets": [
+      "Chinas offizieller Einkaufsmanagerindex (NBS) stieg im November nur um 0,1 Punkte auf 49,4 und blieb unter der Wachstumsschwelle; Neuaufträge stagnierten bei 49,4 (Xinhua).",
+      "Die Inflation in großen Bundesländern sank im November, etwa in Bayern auf 2,6 % (Oktober: 2,8 %); von Reuters befragte Ökonomen erwarten bundesweit 2,7 %.",
+      "Für den Euroraum erwartet die Reuters-Umfrage einen Inflationsrückgang auf 3,9 % (Oktober: 4,0 %).",
+      "Die OPEC+ vertagte am 30.11. die Entscheidung über neue Förderkapazitäts-Basiswerte auf spätestens 6. Juni 2027 (AFP)."
+    ],
+    "implication": "Die schwache Nachfrage in China belastet BMWs Absatz dort weiter, leicht nachlassender Preisdruck in Europa stützt Zinsumfeld und Kaufkraft, die Ölpreisunsicherheit bleibt – insgesamt neutral bis eher negativ.",
+    "sources": [
+      {
+        "name": "Xinhua (NBS-Daten)",
+        "url": "https://english.news.cn/20261130/5f3147c901934251aca69d1b2bc6f863/c.html"
+      },
+      {
+        "name": "Reuters (via KFGO)",
+        "url": "https://kfgo.com/2026/11/30/inflation-dips-in-key-german-states-in-november-pointing-to-national-fall/"
+      },
+      {
+        "name": "AFP (via Malay Mail)",
+        "url": "https://www.malaymail.com/news/money/2026/11/30/opec-defers-contentious-capacity-decision-as-oil-market-uncertainty-persists/245396"
+      }
+    ],
+    "class": -1,
+    "classifiedBy": "nachträglich (Claude, 2026-12-03)"
+  },
+  {
+    "date": "2026-12-01",
+    "status": "ok",
+    "bullets": [
+      "Der Einkaufsmanagerindex der Euroraum-Industrie stieg im November auf 53,0 (Oktober: 52,7), ein 54-Monats-Hoch; Lieferzeiten sind so lang wie seit Mai nicht (Reuters).",
+      "Für die Euroraum-Inflation im November werden laut Reuters 3,9 % erwartet; eine Reuters-Umfrage sieht im Dezember eine letzte Zinserhöhung der EZB.",
+      "Die Märkte halten eine Zinserhöhung der Fed am 9. Dezember für sicher; die 10-jährige US-Rendite stieg auf bis zu 4,98 %, der Euro notierte bei 1,0915 Dollar (Reuters).",
+      "Ford beendet bis Juni 2028 die Autoproduktion in Köln, rund 2.300 Stellen fallen weg (Handelsblatt)."
+    ],
+    "implication": "Für BMW eher neutral bis leicht negativ: Die robuste Euroraum-Industrie stützt die Nachfrage, steigende Zinsen, Lieferengpässe und Kostendruck in Europa belasten jedoch Finanzierung und Marge.",
+    "sources": [
+      {
+        "name": "Reuters (via WHTC)",
+        "url": "https://whtc.com/2026/12/01/euro-zone-manufacturing-growth-at-4-1-2-year-high-in-november-but-supply-strains-push-up-prices-pmi-shows/"
+      },
+      {
+        "name": "Reuters (via MarketScreener)",
+        "url": "https://www.marketscreener.com/news/stocks-start-december-higher-as-dollar-eases-fed-and-ai-in-focus-ce7851dfda8af621"
+      },
+      {
+        "name": "Handelsblatt",
+        "url": "https://handelsblatt.com/unternehmen/industrie/ford-autobauer-beendet-fahrzeugbau-in-koeln/100273982.html"
+      }
+    ],
+    "class": -1,
+    "classifiedBy": "nachträglich (Claude, 2026-12-03)"
+  },
+  {
+    "date": "2026-12-02",
+    "status": "keine_belastbaren_quellen",
+    "note": "Geprüft wurden Euroraum-Inflation (Eurostat-Flash), Fed/EZB/Dollar sowie Zölle und Autoabsatz in Europa/China; die Suche lieferte keine Treffer von heute oder gestern aus Reuters, Bloomberg, FT, Handelsblatt, Eurostat oder Verbänden mit abrufbarem Inhalt, nur ältere Artikel und Vorschauen.",
+    "sources": [],
+    "class": null
+  },
+  {
+    "date": "2026-12-03",
+    "status": "ok",
+    "bullets": [
+      "Die Euroraum-Inflation sank im November von 4,0 % auf 3,7 %, dennoch wird für den 17. Dezember die dritte EZB-Zinserhöhung des Jahres erwartet.",
+      "Brent notiert laut AP bei 94,71 Dollar je Barrel, gegenüber rund 72 Dollar vor Beginn des Iran-Kriegs; ein dauerhaftes US-Iran-Abkommen fehlt.",
+      "In Deutschland stiegen die Pkw-Neuzulassungen im November um 4,4 %, die reiner Elektroautos um 78,3 % auf 38 % Marktanteil."
+    ],
+    "implication": "Für BMW eher negativ: Zins- und Energiekostenrisiken dürften Nachfrage und Marge belasten, während der deutsche E-Auto-Boom eine Absatzchance bietet.",
+    "sources": [
+      {
+        "name": "Reuters (via Global Banking & Finance Review)",
+        "url": "https://www.globalbankingandfinance.com/euro-zone-inflation-eases-december-rate-hike-still-likely/"
+      },
+      {
+        "name": "AP (via CP24)",
+        "url": "https://www.cp24.com/news/money/2026/12/03/world-stocks-are-mostly-higher-as-the-nvidia-inquiry-widens-in-the-us/"
+      },
+      {
+        "name": "VDIK",
+        "url": "https://www.vdik.de/2026/vdik-elektroautos-erreichen-im-november-neuen-rekordmarktanteil/"
+      }
+    ],
+    "class": -1,
+    "classifiedBy": "nachträglich (Claude, 2026-12-03)"
+  },
   {
     "date": "2026-12-04",
     "status": "ok",
@@ -870,6 +870,28 @@
       {
         "name": "Investing.com (Eurostat-Daten)",
         "url": "https://www.investing.com/news/economic-indicators/euro-area-retail-trade-volume-rises-04-in-october-93CH-5066889"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "status": "ok",
+    "class": -1,
+    "bullets": [
+      "Deutsche Industrieaufträge sanken im Oktober um 3,1 % zum Vormonat (erwartet: +1,0 %), die der Automobilindustrie um 7,9 % (AWP/Destatis).",
+      "Die Inlandsaufträge brachen um 10,5 % ein, die Auslandsaufträge legten um 2,1 % zu.",
+      "Laut Reuters-Umfrage dürften Chinas Exporte im November um 30,5 % gestiegen sein, während die offizielle Industriestimmung zum zweiten Mal in Folge schwächer ausfiel.",
+      "Der US-China-Zollwaffenstillstand läuft am 10. Januar aus; die EU begrenzt Hybrid-Importe aus China auf 350.000 Fahrzeuge pro Jahr (Reuters)."
+    ],
+    "implication": "Für BMW eher negativ: Schwache deutsche Autonachfrage, Chinas Exportdruck und der ungewisse Zollstreit belasten Absatz und Marge, während die EU-Importgrenze nur begrenzt entlastet.",
+    "sources": [
+      {
+        "name": "Reuters (via Investing.com)",
+        "url": "https://www.investing.com/news/economy-news/chinas-exports-seen-extending-solid-momentum-in-november-reuters-poll-5070027"
+      },
+      {
+        "name": "AWP/Destatis (via cash.ch)",
+        "url": "https://www.cash.ch/news/deutsche-industrieauftrage-sinken-dampfer-fur-autoindustrie-990849"
       }
     ]
   }
