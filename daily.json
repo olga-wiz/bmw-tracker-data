@@ -1,22 +1,26 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "status": "ok",
   "class": -1,
   "bullets": [
-    "Deutsche Industrieaufträge sanken im Oktober um 3,1 % zum Vormonat (erwartet: +1,0 %), die der Automobilindustrie um 7,9 % (AWP/Destatis).",
-    "Die Inlandsaufträge brachen um 10,5 % ein, die Auslandsaufträge legten um 2,1 % zu.",
-    "Laut Reuters-Umfrage dürften Chinas Exporte im November um 30,5 % gestiegen sein, während die offizielle Industriestimmung zum zweiten Mal in Folge schwächer ausfiel.",
-    "Der US-China-Zollwaffenstillstand läuft am 10. Januar aus; die EU begrenzt Hybrid-Importe aus China auf 350.000 Fahrzeuge pro Jahr (Reuters)."
+    "Chinas Pkw-Inlandsabsatz fiel im November um 23,1 % auf 1,725 Mio. Fahrzeuge, während die Autoexporte um 46,7 % zulegten (CPCA laut Reuters).",
+    "Chinesische Marken überholen laut CMBI-Analyst zunehmend deutsche Premiumhersteller bei Autos über 400.000 Yuan.",
+    "Die deutsche Industrieproduktion sank im Oktober um 2,8 % zum Vormonat, die Autoproduktion um 12,3 % (Destatis laut Reuters).",
+    "Brent fiel am Dienstagmorgen auf 89,63 Dollar, trotz neuer Zwischenfälle mit Tankern in der Straße von Hormus (Reuters)."
   ],
-  "implication": "Für BMW eher negativ: Schwache deutsche Autonachfrage, Chinas Exportdruck und der ungewisse Zollstreit belasten Absatz und Marge, während die EU-Importgrenze nur begrenzt entlastet.",
+  "implication": "Für BMW eher negativ: Der schrumpfende chinesische Markt und der Wettbewerb im Premiumsegment gefährden Absatz und Marge; das günstigere Öl entlastet nur begrenzt und unsicher.",
   "sources": [
     {
-      "name": "Reuters (via Investing.com)",
-      "url": "https://www.investing.com/news/economy-news/chinas-exports-seen-extending-solid-momentum-in-november-reuters-poll-5070027"
+      "name": "Reuters (via WHTC), Automarkt China",
+      "url": "https://whtc.com/2026/12/08/chinas-car-sales-fall-in-november-as-home-market-heads-for-worst-year-in-over-a-decade/"
     },
     {
-      "name": "AWP/Destatis (via cash.ch)",
-      "url": "https://www.cash.ch/news/deutsche-industrieauftrage-sinken-dampfer-fur-autoindustrie-990849"
+      "name": "Reuters (via WHTC), Industrieproduktion",
+      "url": "https://whtc.com/2026/12/08/german-industrial-output-falls-more-than-expected-in-october/"
+    },
+    {
+      "name": "Reuters (via Business Recorder), Öl",
+      "url": "https://www.brecorder.com/news/40452589/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk"
     }
   ]
 }

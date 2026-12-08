@@ -894,5 +894,31 @@
         "url": "https://www.cash.ch/news/deutsche-industrieauftrage-sinken-dampfer-fur-autoindustrie-990849"
       }
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "status": "ok",
+    "class": -1,
+    "bullets": [
+      "Chinas Pkw-Inlandsabsatz fiel im November um 23,1 % auf 1,725 Mio. Fahrzeuge, während die Autoexporte um 46,7 % zulegten (CPCA laut Reuters).",
+      "Chinesische Marken überholen laut CMBI-Analyst zunehmend deutsche Premiumhersteller bei Autos über 400.000 Yuan.",
+      "Die deutsche Industrieproduktion sank im Oktober um 2,8 % zum Vormonat, die Autoproduktion um 12,3 % (Destatis laut Reuters).",
+      "Brent fiel am Dienstagmorgen auf 89,63 Dollar, trotz neuer Zwischenfälle mit Tankern in der Straße von Hormus (Reuters)."
+    ],
+    "implication": "Für BMW eher negativ: Der schrumpfende chinesische Markt und der Wettbewerb im Premiumsegment gefährden Absatz und Marge; das günstigere Öl entlastet nur begrenzt und unsicher.",
+    "sources": [
+      {
+        "name": "Reuters (via WHTC), Automarkt China",
+        "url": "https://whtc.com/2026/12/08/chinas-car-sales-fall-in-november-as-home-market-heads-for-worst-year-in-over-a-decade/"
+      },
+      {
+        "name": "Reuters (via WHTC), Industrieproduktion",
+        "url": "https://whtc.com/2026/12/08/german-industrial-output-falls-more-than-expected-in-october/"
+      },
+      {
+        "name": "Reuters (via Business Recorder), Öl",
+        "url": "https://www.brecorder.com/news/40452589/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk"
+      }
+    ]
   }
 ]
