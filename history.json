@@ -920,5 +920,27 @@
         "url": "https://www.brecorder.com/news/40452589/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk"
       }
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "status": "ok",
+    "class": -1,
+    "bullets": [
+      "Chinas Exporte stiegen im November um 30,2 % und die Importe um 41,8 %; der Handelsüberschuss lag in elf Monaten bei 1,16 Bio. US-Dollar (Reuters).",
+      "Chinas Pkw-Inlandsabsatz sank im November um 23,1 %, die Autoexporte legten um 46,7 % zu (Reuters).",
+      "Die EU begrenzt seit 1. Dezember vorübergehend Hybridimporte aus China, zugleich nehmen die US-China-Zollspannungen laut Reuters zu.",
+      "Brent notierte am Mittwoch bei 90,20 US-Dollar (-0,6 %); Risiken in der Straße von Hormus begrenzten die Verluste (Reuters)."
+    ],
+    "implication": "Für BMW eher negativ: Schwache Nachfrage in China bei zugleich wachsendem chinesischem Exportdruck belastet Absatz und Marge, die Zollspannungen und der hohe Ölpreis erhöhen die Unsicherheit.",
+    "sources": [
+      {
+        "name": "Reuters (via WNCY), China-Außenhandel und Automarkt",
+        "url": "https://wncy.com/2026/12/07/chinas-november-exports-grow-30-2-y-y-trade-surplus-hits-1-16-trillion/"
+      },
+      {
+        "name": "Reuters (via Business Recorder), Ölpreis",
+        "url": "https://www.brecorder.com/news/40452762/oil-prices-ease-on-us-crude-fuel-inventory-rise"
+      }
+    ]
   }
 ]
