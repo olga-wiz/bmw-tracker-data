@@ -1,22 +1,30 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "status": "ok",
   "class": -1,
   "bullets": [
-    "Chinas Exporte stiegen im November um 30,2 % und die Importe um 41,8 %; der Handelsüberschuss lag in elf Monaten bei 1,16 Bio. US-Dollar (Reuters).",
-    "Chinas Pkw-Inlandsabsatz sank im November um 23,1 %, die Autoexporte legten um 46,7 % zu (Reuters).",
-    "Die EU begrenzt seit 1. Dezember vorübergehend Hybridimporte aus China, zugleich nehmen die US-China-Zollspannungen laut Reuters zu.",
-    "Brent notierte am Mittwoch bei 90,20 US-Dollar (-0,6 %); Risiken in der Straße von Hormus begrenzten die Verluste (Reuters)."
+    "Die US-Notenbank erhöhte am Mittwoch den Leitzins auf 4,00–4,25 % und signalisiert für 2027 weitere Schritte (Reuters).",
+    "Deutschlands Exporte sanken im Oktober um 2,1 % zum Vormonat, jene nach China um 3,0 % (Reuters).",
+    "Das US-Repräsentantenhaus billigte ein Importverbot für chinesische Autos; die Zustimmung des Senats ist ungewiss (AFP).",
+    "Brent notierte am Donnerstag bei 89,77 US-Dollar und liegt seit Monatsbeginn über 5 % tiefer (Reuters)."
   ],
-  "implication": "Für BMW eher negativ: Schwache Nachfrage in China bei zugleich wachsendem chinesischem Exportdruck belastet Absatz und Marge, die Zollspannungen und der hohe Ölpreis erhöhen die Unsicherheit.",
+  "implication": "Für BMW eher negativ: Höhere US-Zinsen dürften Autofinanzierungen verteuern, die sinkenden deutschen Exporte nach China mahnen zur Vorsicht beim Absatz, und das günstigere Öl entlastet nur begrenzt.",
   "sources": [
     {
-      "name": "Reuters (via WNCY), China-Außenhandel und Automarkt",
-      "url": "https://wncy.com/2026/12/07/chinas-november-exports-grow-30-2-y-y-trade-surplus-hits-1-16-trillion/"
+      "name": "Reuters (via Business Recorder), Fed",
+      "url": "https://www.brecorder.com/news/40452839/fed-raises-rates-by-quarter-percentage-point-sees-multiple-hikes-next-year"
     },
     {
-      "name": "Reuters (via Business Recorder), Ölpreis",
-      "url": "https://www.brecorder.com/news/40452762/oil-prices-ease-on-us-crude-fuel-inventory-rise"
+      "name": "Reuters (via Investing.com), deutsche Exporte",
+      "url": "https://www.investing.com/news/economy-news/german-exports-fall-more-than-expected-in-october-5075501"
+    },
+    {
+      "name": "AFP (via Gulf News), US-Importverbot",
+      "url": "https://gulfnews.com/business/retail/us-house-passes-bill-to-ban-chinese-car-imports-beijing-hits-back-1.500778398"
+    },
+    {
+      "name": "Reuters (via Business Recorder), Öl",
+      "url": "https://www.brecorder.com/news/40452961/oil-little-changed-growth-in-supply-exerts-downward-pressure"
     }
   ]
 }
