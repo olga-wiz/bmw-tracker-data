@@ -972,5 +972,35 @@
         "url": "https://www.brecorder.com/news/40452961/oil-little-changed-growth-in-supply-exerts-downward-pressure"
       }
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "status": "ok",
+    "class": -1,
+    "bullets": [
+      "Brent fiel am Freitag um 5 % auf 85,63 US-Dollar, den tiefsten Stand seit August (Reuters, Stand 10:30 GMT).",
+      "Nach der Fed-Zinserhöhung erreichte der Dollar den höchsten Stand seit April 2025; der Euro fiel unter 1,08 Dollar (CaixaBank Research).",
+      "Der S&P 500 schloss am Donnerstag fast 10 % unter seinem Oktober-Rekordhoch (Reuters).",
+      "Chinas Fahrzeugexporte stiegen im November um 41,8 % auf rund 1,03 Millionen (CAAM laut Xinhua)."
+    ],
+    "implication": "Für BMW eher negativ: Höhere US-Zinsen, nervöse Märkte und Chinas Exportoffensive dürften Nachfrage und Marge belasten; billigeres Öl und schwächerer Euro entlasten nur unsicher.",
+    "sources": [
+      {
+        "name": "Reuters (via Business Recorder), Öl",
+        "url": "https://www.brecorder.com/news/40453137/oil-falls-5-after-us-house-vote-to-curb-iran-war-netanyahu-ouster"
+      },
+      {
+        "name": "CaixaBank Research, Finanzmärkte",
+        "url": "https://www.caixabankresearch.com/en/publications/financial-markets-daily-report/11-december-2026"
+      },
+      {
+        "name": "Reuters (via Investing.com), US-Aktien",
+        "url": "https://www.investing.com/news/economy-news/investors-seek-balm-in-tech-earnings-after-rocky-week-5081456"
+      },
+      {
+        "name": "Xinhua, CAAM-Daten",
+        "url": "https://english.news.cn/20261210/ef140753a86f4f6592d51a8d9a570cd6/c.html"
+      }
+    ]
   }
 ]

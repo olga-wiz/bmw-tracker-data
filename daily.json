@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "status": "ok",
   "class": -1,
   "bullets": [
-    "Die US-Notenbank erhöhte am Mittwoch den Leitzins auf 4,00–4,25 % und signalisiert für 2027 weitere Schritte (Reuters).",
-    "Deutschlands Exporte sanken im Oktober um 2,1 % zum Vormonat, jene nach China um 3,0 % (Reuters).",
-    "Das US-Repräsentantenhaus billigte ein Importverbot für chinesische Autos; die Zustimmung des Senats ist ungewiss (AFP).",
-    "Brent notierte am Donnerstag bei 89,77 US-Dollar und liegt seit Monatsbeginn über 5 % tiefer (Reuters)."
+    "Brent fiel am Freitag um 5 % auf 85,63 US-Dollar, den tiefsten Stand seit August (Reuters, Stand 10:30 GMT).",
+    "Nach der Fed-Zinserhöhung erreichte der Dollar den höchsten Stand seit April 2025; der Euro fiel unter 1,08 Dollar (CaixaBank Research).",
+    "Der S&P 500 schloss am Donnerstag fast 10 % unter seinem Oktober-Rekordhoch (Reuters).",
+    "Chinas Fahrzeugexporte stiegen im November um 41,8 % auf rund 1,03 Millionen (CAAM laut Xinhua)."
   ],
-  "implication": "Für BMW eher negativ: Höhere US-Zinsen dürften Autofinanzierungen verteuern, die sinkenden deutschen Exporte nach China mahnen zur Vorsicht beim Absatz, und das günstigere Öl entlastet nur begrenzt.",
+  "implication": "Für BMW eher negativ: Höhere US-Zinsen, nervöse Märkte und Chinas Exportoffensive dürften Nachfrage und Marge belasten; billigeres Öl und schwächerer Euro entlasten nur unsicher.",
   "sources": [
     {
-      "name": "Reuters (via Business Recorder), Fed",
-      "url": "https://www.brecorder.com/news/40452839/fed-raises-rates-by-quarter-percentage-point-sees-multiple-hikes-next-year"
-    },
-    {
-      "name": "Reuters (via Investing.com), deutsche Exporte",
-      "url": "https://www.investing.com/news/economy-news/german-exports-fall-more-than-expected-in-october-5075501"
-    },
-    {
-      "name": "AFP (via Gulf News), US-Importverbot",
-      "url": "https://gulfnews.com/business/retail/us-house-passes-bill-to-ban-chinese-car-imports-beijing-hits-back-1.500778398"
-    },
-    {
       "name": "Reuters (via Business Recorder), Öl",
-      "url": "https://www.brecorder.com/news/40452961/oil-little-changed-growth-in-supply-exerts-downward-pressure"
+      "url": "https://www.brecorder.com/news/40453137/oil-falls-5-after-us-house-vote-to-curb-iran-war-netanyahu-ouster"
+    },
+    {
+      "name": "CaixaBank Research, Finanzmärkte",
+      "url": "https://www.caixabankresearch.com/en/publications/financial-markets-daily-report/11-december-2026"
+    },
+    {
+      "name": "Reuters (via Investing.com), US-Aktien",
+      "url": "https://www.investing.com/news/economy-news/investors-seek-balm-in-tech-earnings-after-rocky-week-5081456"
+    },
+    {
+      "name": "Xinhua, CAAM-Daten",
+      "url": "https://english.news.cn/20261210/ef140753a86f4f6592d51a8d9a570cd6/c.html"
     }
   ]
 }
