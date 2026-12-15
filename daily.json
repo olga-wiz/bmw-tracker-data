@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "status": "ok",
   "class": -1,
   "bullets": [
-    "Xi mahnte die EU-Spitze in Miami, China bei der Diversifizierung nicht auszuschließen; Chinas Überschuss mit der EU übersteigt 1 Mrd. Euro täglich (Reuters).",
-    "Der Euro notierte am Montag bei 1,0762 Dollar, nahe dem tiefsten Stand seit März 2025 (Reuters).",
-    "Von EZB, Bank of Japan und Bank of England werden diese Woche Zinserhöhungen um je 0,25 Punkte erwartet (Reuters).",
-    "Brent stieg am Montag um 1,3 % auf 85,89 Dollar, nach 7,5 % Minus in der Vorwoche (Reuters)."
+    "Chinas Industrieproduktion wuchs im November nur noch um 4,6 % (Prognose 5 %), die Einzelhandelsumsätze legten nur um 0,5 % zu (Reuters).",
+    "Chinas Anlageinvestitionen sanken im Zeitraum Januar–November um 8,9 % (zuvor −8,1 %; erwartet −8,3 %) (Reuters).",
+    "Der Euro fiel auf 1,0750 US-Dollar, den tiefsten Stand seit März 2025; Brent stieg um 1,3 % auf 85,89 US-Dollar (Reuters).",
+    "EZB, BoJ und BoE sollen diese Woche die Zinsen um je 25 Basispunkte anheben (EZB-Einlagensatz auf 2,75 % erwartet); Trump und Xi treffen sich am Dienstagabend beim G20, Beobachter erwarten eine Fortsetzung der Handelspause (Reuters)."
   ],
-  "implication": "Für BMW eher negativ: Handelsreibungen zwischen EU und China sowie steigende Zinsen gefährden Absatz und Finanzierungsnachfrage; der schwache Euro und das zuletzt billigere Öl entlasten nur unsicher.",
+  "implication": "Für BMW eher negativ: Chinas schwache Nachfrage und höhere Zinsen belasten Absatz und Finanzierung, der schwache Euro hilft dem Export nur unsicher, und ein teureres Öl wirkt belastend.",
   "sources": [
     {
-      "name": "Reuters (via WMBD), EU-China",
-      "url": "https://wmbdradio.com/2026/12/13/chinas-xi-meets-eus-costa-and-von-der-leyen-in-miami/"
+      "name": "Reuters (via WTVB), China-Daten",
+      "url": "https://wtvbam.com/2026/12/14/chinas-factory-output-slows-in-november-retail-sales-pick-up-slightly/"
     },
     {
       "name": "Reuters (via Euronext), Märkte",
-      "url": "https://live.euronext.com/en/financial-news/global-stocks-rise-euro-stays-near-21-month-low-ahead-central-bank-meetings"
+      "url": "https://live.euronext.com/en/financial-news/stock-rebound-fades-eurodollar-hits-fresh-21-month-low-oil"
     }
   ]
 }
