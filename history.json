@@ -1046,5 +1046,31 @@
         "url": "https://live.euronext.com/en/financial-news/stock-rebound-fades-eurodollar-hits-fresh-21-month-low-oil"
       }
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "status": "ok",
+    "class": -1,
+    "bullets": [
+      "Der Euroraum-PMI sank im Dezember auf 51,3 (November 51,9), mit nachlassendem Schwung in Deutschland (Reuters).",
+      "Alle von Reuters befragten Ökonomen erwarten am Donnerstag eine EZB-Zinserhöhung; der Einlagensatz stiege auf 2,75 % (Reuters).",
+      "Trumps Treffen mit Xi brachte keine formellen Abkommen; die Verlängerung der im Januar auslaufenden Handelspause ist nur möglich (AP).",
+      "Brent stieg um 1,0 % auf 84,02 US-Dollar, nachdem die Preise am Dienstag rund 2 % auf Viermonatstiefs gefallen waren (Reuters)."
+    ],
+    "implication": "Für BMW eher negativ: Schwächere Konjunktur und höhere Zinsen dürften Nachfrage und Finanzierung belasten, und die offene US-China-Handelsfrage bleibt ein Risiko.",
+    "sources": [
+      {
+        "name": "Reuters (via WTBX), Euroraum-PMI",
+        "url": "https://wtbx.com/2026/12/16/euro-zone-growth-slows-to-six-month-low-in-december-but-new-orders-confidence-improve-pmi-shows/"
+      },
+      {
+        "name": "AP (via WSVN), Trump-Xi",
+        "url": "https://wsvn.com/news/us-world/trump-xi-g20-dinner/"
+      },
+      {
+        "name": "Reuters (via Investing.com), Öl",
+        "url": "https://www.investing.com/news/commodities-news/oil-prices-edge-higher-on-us-inventory-draw-5088737"
+      }
+    ]
   }
 ]
