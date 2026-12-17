@@ -1,26 +1,30 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "status": "ok",
   "class": -1,
   "bullets": [
-    "Der Euroraum-PMI sank im Dezember auf 51,3 (November 51,9), mit nachlassendem Schwung in Deutschland (Reuters).",
-    "Alle von Reuters befragten Ökonomen erwarten am Donnerstag eine EZB-Zinserhöhung; der Einlagensatz stiege auf 2,75 % (Reuters).",
-    "Trumps Treffen mit Xi brachte keine formellen Abkommen; die Verlängerung der im Januar auslaufenden Handelspause ist nur möglich (AP).",
-    "Brent stieg um 1,0 % auf 84,02 US-Dollar, nachdem die Preise am Dienstag rund 2 % auf Viermonatstiefs gefallen waren (Reuters)."
+    "Für die EZB wird heute eine Zinserhöhung auf 2,75 % erwartet; alle 73 befragten Analysten rechnen damit (Reuters).",
+    "Der ifo-Index stieg im Dezember nur auf 90,7 (November 90,6); die Erwartungen für Anfang 2027 trübten sich ein (ifo).",
+    "Der US-Senat beschloss ein Verbot chinesischer Fahrzeuge bis mindestens 2042; Repräsentantenhaus und Präsident müssen noch zustimmen (Reuters).",
+    "Die EU fordert von China Marktzugang und verlässliche Lieferketten; die US-China-Handelspause läuft am 10. Januar aus (Euronews)."
   ],
-  "implication": "Für BMW eher negativ: Schwächere Konjunktur und höhere Zinsen dürften Nachfrage und Finanzierung belasten, und die offene US-China-Handelsfrage bleibt ein Risiko.",
+  "implication": "Für BMW eher negativ: Höhere Zinsen, Deutschlands schwache Erholung und ungelöste Handelskonflikte belasten Nachfrage und Planungssicherheit.",
   "sources": [
     {
-      "name": "Reuters (via WTBX), Euroraum-PMI",
-      "url": "https://wtbx.com/2026/12/16/euro-zone-growth-slows-to-six-month-low-in-december-but-new-orders-confidence-improve-pmi-shows/"
+      "name": "Reuters (via Yahoo Finance), EZB",
+      "url": "https://finance.yahoo.com/economy/policy/articles/ecb-hike-rates-again-investors-231148416.html"
     },
     {
-      "name": "AP (via WSVN), Trump-Xi",
-      "url": "https://wsvn.com/news/us-world/trump-xi-g20-dinner/"
+      "name": "ifo Institut, Geschäftsklima",
+      "url": "https://www.ifo.de/en/survey/ifo-business-climate-index-germany"
     },
     {
-      "name": "Reuters (via Investing.com), Öl",
-      "url": "https://www.investing.com/news/commodities-news/oil-prices-edge-higher-on-us-inventory-draw-5088737"
+      "name": "Reuters (via Business Recorder), US-Senat",
+      "url": "https://www.brecorder.com/news/40454083/us-senate-passes-chinese-car-ban-through-at-least-2042"
+    },
+    {
+      "name": "Euronews, EU-China",
+      "url": "https://www.euronews.com/2026/12/17/china-says-cooperation-with-europe-outweighs-competition-after-xis-g20-talks"
     }
   ]
 }
