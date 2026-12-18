@@ -1102,5 +1102,31 @@
         "url": "https://www.euronews.com/2026/12/17/china-says-cooperation-with-europe-outweighs-competition-after-xis-g20-talks"
       }
     ]
+  },
+  {
+    "date": "2026-12-18",
+    "status": "ok",
+    "class": -1,
+    "bullets": [
+      "Die EZB hob die Leitzinsen um 25 Basispunkte an, ließ weitere Erhöhungen Anfang 2027 offen und erhöhte ihre Inflationsprognose für 2027 (Reuters, EZB).",
+      "Die Bank of Japan erhöhte den Leitzins um 25 Basispunkte auf 1,5 %; der Yen steht bei rund 161 je Dollar (Reuters).",
+      "Der Euro notiert bei 1,0734 US-Dollar nahe einem 21-Monats-Tief, der neunte Wochenverlust in Folge (Reuters).",
+      "Brent liegt bei rund 89,6 US-Dollar je Barrel, in 2026 etwa 47 % im Plus, getrieben vom Krieg im Nahen Osten (Reuters)."
+    ],
+    "implication": "Höhere Zinsen und teure Energie belasten Finanzierung, Nachfrage und Kosten, der schwache Euro stützt nur teilweise die Auslandserlöse, daher leicht negativ für BMW.",
+    "sources": [
+      {
+        "name": "Reuters (Business Recorder): European shares steady as investors digest ECB decision",
+        "url": "https://www.brecorder.com/news/40454253/european-shares-steady-as-investors-digest-ecb-decision-novo-nordisk-gains"
+      },
+      {
+        "name": "Reuters (Business Recorder): Asian stocks rise after US tech rally, yen steady as BOJ hikes",
+        "url": "https://www.brecorder.com/news/40454238/asian-stocks-rise-after-us-tech-rally-yen-steady-as-boj-hikes"
+      },
+      {
+        "name": "EZB: Monetary policy statement 17.12.2026",
+        "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html"
+      }
+    ]
   }
 ]

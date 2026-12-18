@@ -1,30 +1,26 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "status": "ok",
   "class": -1,
   "bullets": [
-    "Für die EZB wird heute eine Zinserhöhung auf 2,75 % erwartet; alle 73 befragten Analysten rechnen damit (Reuters).",
-    "Der ifo-Index stieg im Dezember nur auf 90,7 (November 90,6); die Erwartungen für Anfang 2027 trübten sich ein (ifo).",
-    "Der US-Senat beschloss ein Verbot chinesischer Fahrzeuge bis mindestens 2042; Repräsentantenhaus und Präsident müssen noch zustimmen (Reuters).",
-    "Die EU fordert von China Marktzugang und verlässliche Lieferketten; die US-China-Handelspause läuft am 10. Januar aus (Euronews)."
+    "Die EZB hob die Leitzinsen um 25 Basispunkte an, ließ weitere Erhöhungen Anfang 2027 offen und erhöhte ihre Inflationsprognose für 2027 (Reuters, EZB).",
+    "Die Bank of Japan erhöhte den Leitzins um 25 Basispunkte auf 1,5 %; der Yen steht bei rund 161 je Dollar (Reuters).",
+    "Der Euro notiert bei 1,0734 US-Dollar nahe einem 21-Monats-Tief, der neunte Wochenverlust in Folge (Reuters).",
+    "Brent liegt bei rund 89,6 US-Dollar je Barrel, in 2026 etwa 47 % im Plus, getrieben vom Krieg im Nahen Osten (Reuters)."
   ],
-  "implication": "Für BMW eher negativ: Höhere Zinsen, Deutschlands schwache Erholung und ungelöste Handelskonflikte belasten Nachfrage und Planungssicherheit.",
+  "implication": "Höhere Zinsen und teure Energie belasten Finanzierung, Nachfrage und Kosten, der schwache Euro stützt nur teilweise die Auslandserlöse, daher leicht negativ für BMW.",
   "sources": [
     {
-      "name": "Reuters (via Yahoo Finance), EZB",
-      "url": "https://finance.yahoo.com/economy/policy/articles/ecb-hike-rates-again-investors-231148416.html"
+      "name": "Reuters (Business Recorder): European shares steady as investors digest ECB decision",
+      "url": "https://www.brecorder.com/news/40454253/european-shares-steady-as-investors-digest-ecb-decision-novo-nordisk-gains"
     },
     {
-      "name": "ifo Institut, Geschäftsklima",
-      "url": "https://www.ifo.de/en/survey/ifo-business-climate-index-germany"
+      "name": "Reuters (Business Recorder): Asian stocks rise after US tech rally, yen steady as BOJ hikes",
+      "url": "https://www.brecorder.com/news/40454238/asian-stocks-rise-after-us-tech-rally-yen-steady-as-boj-hikes"
     },
     {
-      "name": "Reuters (via Business Recorder), US-Senat",
-      "url": "https://www.brecorder.com/news/40454083/us-senate-passes-chinese-car-ban-through-at-least-2042"
-    },
-    {
-      "name": "Euronews, EU-China",
-      "url": "https://www.euronews.com/2026/12/17/china-says-cooperation-with-europe-outweighs-competition-after-xis-g20-talks"
+      "name": "EZB: Monetary policy statement 17.12.2026",
+      "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html"
     }
   ]
 }
