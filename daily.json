@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "status": "ok",
   "class": -1,
   "bullets": [
-    "Die EZB hob die Leitzinsen um 25 Basispunkte an, ließ weitere Erhöhungen Anfang 2027 offen und erhöhte ihre Inflationsprognose für 2027 (Reuters, EZB).",
-    "Die Bank of Japan erhöhte den Leitzins um 25 Basispunkte auf 1,5 %; der Yen steht bei rund 161 je Dollar (Reuters).",
-    "Der Euro notiert bei 1,0734 US-Dollar nahe einem 21-Monats-Tief, der neunte Wochenverlust in Folge (Reuters).",
-    "Brent liegt bei rund 89,6 US-Dollar je Barrel, in 2026 etwa 47 % im Plus, getrieben vom Krieg im Nahen Osten (Reuters)."
+    "Die Fed hob die Zinsen diesen Monat um 25 Basispunkte an (zweite Erhöhung 2026); der Markt preist rund zwei weitere für 2027 ein (Reuters).",
+    "Iran griff am Donnerstag mindestens acht Öltanker an, so viele wie an keinem Tag seit Kriegsbeginn im Februar; Brent liegt bei rund 89,5 US-Dollar, Wochenplus über 5 % (Reuters).",
+    "Der Euro gab zuletzt weiter gegenüber Dollar und Yen nach, der Markt erwartet den EZB-Zinsgipfel bei 3 % (CaixaBank Research).",
+    "Fortschritte in den US-China-Handelsgesprächen stützten am Freitag die Risikostimmung an den Aktienmärkten (CaixaBank Research)."
   ],
-  "implication": "Höhere Zinsen und teure Energie belasten Finanzierung, Nachfrage und Kosten, der schwache Euro stützt nur teilweise die Auslandserlöse, daher leicht negativ für BMW.",
+  "implication": "Höhere Zinsen, teurere Energie und Tankerrisiken belasten Finanzierung, Nachfrage und Kosten; Entspannung im US-China-Handel und der schwache Euro mildern das nur teilweise, daher leicht negativ für BMW.",
   "sources": [
     {
-      "name": "Reuters (Business Recorder): European shares steady as investors digest ECB decision",
-      "url": "https://www.brecorder.com/news/40454253/european-shares-steady-as-investors-digest-ecb-decision-novo-nordisk-gains"
+      "name": "Reuters (Business Recorder): Wall Street Week Ahead: Inflation data headlines holiday-shortened week",
+      "url": "https://www.brecorder.com/news/40454550"
     },
     {
-      "name": "Reuters (Business Recorder): Asian stocks rise after US tech rally, yen steady as BOJ hikes",
-      "url": "https://www.brecorder.com/news/40454238/asian-stocks-rise-after-us-tech-rally-yen-steady-as-boj-hikes"
+      "name": "Reuters (The Star): Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/18/oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium"
     },
     {
-      "name": "EZB: Monetary policy statement 17.12.2026",
-      "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html"
+      "name": "CaixaBank Research: Financial Markets Daily Report 21 December 2026",
+      "url": "https://www.caixabankresearch.com/en/publications/financial-markets-daily-report/21-december-2026"
     }
   ]
 }

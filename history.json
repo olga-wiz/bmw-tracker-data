@@ -1128,5 +1128,31 @@
         "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html"
       }
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "status": "ok",
+    "class": -1,
+    "bullets": [
+      "Die Fed hob die Zinsen diesen Monat um 25 Basispunkte an (zweite Erhöhung 2026); der Markt preist rund zwei weitere für 2027 ein (Reuters).",
+      "Iran griff am Donnerstag mindestens acht Öltanker an, so viele wie an keinem Tag seit Kriegsbeginn im Februar; Brent liegt bei rund 89,5 US-Dollar, Wochenplus über 5 % (Reuters).",
+      "Der Euro gab zuletzt weiter gegenüber Dollar und Yen nach, der Markt erwartet den EZB-Zinsgipfel bei 3 % (CaixaBank Research).",
+      "Fortschritte in den US-China-Handelsgesprächen stützten am Freitag die Risikostimmung an den Aktienmärkten (CaixaBank Research)."
+    ],
+    "implication": "Höhere Zinsen, teurere Energie und Tankerrisiken belasten Finanzierung, Nachfrage und Kosten; Entspannung im US-China-Handel und der schwache Euro mildern das nur teilweise, daher leicht negativ für BMW.",
+    "sources": [
+      {
+        "name": "Reuters (Business Recorder): Wall Street Week Ahead: Inflation data headlines holiday-shortened week",
+        "url": "https://www.brecorder.com/news/40454550"
+      },
+      {
+        "name": "Reuters (The Star): Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium",
+        "url": "https://www.thestar.com.my/business/business-news/2026/12/18/oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium"
+      },
+      {
+        "name": "CaixaBank Research: Financial Markets Daily Report 21 December 2026",
+        "url": "https://www.caixabankresearch.com/en/publications/financial-markets-daily-report/21-december-2026"
+      }
+    ]
   }
 ]
