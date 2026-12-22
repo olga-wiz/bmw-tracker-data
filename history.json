@@ -1154,5 +1154,12 @@
         "url": "https://www.caixabankresearch.com/en/publications/financial-markets-daily-report/21-december-2026"
       }
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "status": "keine_belastbaren_quellen",
+    "class": null,
+    "note": "Geprüft wurden Märkte, Öl, Zinsen/Währungen sowie Zölle und China-Absatz. Die abrufbaren Reuters-Beiträge stammen vom 14. bzw. 18.12. und sind zu alt; die tagesaktuellen Reuters-Seiten (Business Recorder) vom 22.12. sowie der CaixaBank-Tagesbericht ließen sich nicht abrufen, daher keine belegbare Ableitung.",
+    "sources": []
   }
 ]
