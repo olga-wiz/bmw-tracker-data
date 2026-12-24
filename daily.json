@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "status": "keine_belastbaren_quellen",
   "class": null,
-  "note": "Geprüft wurden Märkte/Öl/Währungen, Zölle und China-Absatz sowie die Autobranche. Die Suchtreffer stammten überwiegend von Aggregatoren, Marktportalen oder waren älter als 1–2 Tage; zwei tagesaktuelle Primärquellen aus der zugelassenen Liste ließen sich nicht belegen, daher keine Ableitung.",
+  "note": "Geprüft wurden Märkte/Währungen, EU-China-Handel (Zölle, Hybrid-Quote), Autobranche und BMW-Mitteilungen. Die abrufbaren Primärquellen (EZB-Referenzkurse vom 18.12., BMW Press Club vom 30.09., Chatham House vom 14.12.) waren älter als 1–2 Tage, tagesaktuelle Treffer stammten nur von Aggregatoren; daher keine Ableitung.",
   "sources": []
 }
