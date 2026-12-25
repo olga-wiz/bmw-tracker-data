@@ -1175,5 +1175,12 @@
     "class": null,
     "note": "Geprüft wurden Märkte/Währungen, EU-China-Handel (Zölle, Hybrid-Quote), Autobranche und BMW-Mitteilungen. Die abrufbaren Primärquellen (EZB-Referenzkurse vom 18.12., BMW Press Club vom 30.09., Chatham House vom 14.12.) waren älter als 1–2 Tage, tagesaktuelle Treffer stammten nur von Aggregatoren; daher keine Ableitung.",
     "sources": []
+  },
+  {
+    "date": "2026-12-25",
+    "status": "keine_belastbaren_quellen",
+    "class": null,
+    "note": "Geprüft wurden BMW-Mitteilungen, EU-China-Zölle/Autobranche sowie EZB/Fed und Währungen. Treffer stammten von Aggregatoren, Marktdaten-Seiten oder waren älter als 1–2 Tage (u. a. BMW Press Club zum Geschäftsjahr, Zollartikel von 2024); am Feiertag liegen keine tagesaktuellen Primärquellen vor, daher keine Ableitung.",
+    "sources": []
   }
 ]
