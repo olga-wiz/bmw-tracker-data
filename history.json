@@ -1182,5 +1182,12 @@
     "class": null,
     "note": "Geprüft wurden BMW-Mitteilungen, EU-China-Zölle/Autobranche sowie EZB/Fed und Währungen. Treffer stammten von Aggregatoren, Marktdaten-Seiten oder waren älter als 1–2 Tage (u. a. BMW Press Club zum Geschäftsjahr, Zollartikel von 2024); am Feiertag liegen keine tagesaktuellen Primärquellen vor, daher keine Ableitung.",
     "sources": []
+  },
+  {
+    "date": "2026-12-28",
+    "status": "keine_belastbaren_quellen",
+    "class": null,
+    "note": "Geprüft wurden BMW/Autoindustrie (Zölle, China, Europa) sowie EZB/Fed, Währungen und Rohstoffe. Die Treffer waren undatierte oder ältere Artikel, Marktdaten-Aggregatoren bzw. keine abrufbaren Primärquellen von heute oder den letzten 1–2 Tagen (Feiertagswoche), daher keine belastbare Ableitung.",
+    "sources": []
   }
 ]
