@@ -1196,5 +1196,12 @@
     "class": null,
     "note": "Geprüft wurden BMW/Autoindustrie (Zölle, China, Europa) sowie EZB/Fed, Währungen, Rohstoffe und Weltmärkte. Die Treffer waren ältere oder undatierte Artikel bzw. Marktdaten-Aggregatoren, keine abrufbaren Primärquellen von heute oder den letzten 1–2 Tagen (Jahresendwoche), daher keine belastbare Ableitung.",
     "sources": []
+  },
+  {
+    "date": "2026-12-30",
+    "status": "keine_belastbaren_quellen",
+    "class": null,
+    "note": "Geprüft wurden BMW/Autoindustrie (Zölle, China), Devisen/Rohstoffe sowie Chinas Konjunktur- und Absatzdaten. Die Treffer waren ältere Artikel, Marktdaten-Aggregatoren oder Wire-Weiterverbreitungen ohne abrufbare Primärquelle von heute oder den letzten 1–2 Tagen (Jahresendwoche), daher keine belastbare Ableitung.",
+    "sources": []
   }
 ]
