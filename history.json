@@ -1210,5 +1210,12 @@
     "class": null,
     "note": "Geprüft wurden BMW/Autoindustrie (Zölle, China-Absatz), Devisen/Rohstoffmärkte und Chinas PMI. Die Treffer stammten von älteren Terminen (z. B. 22.–28.12.), aus dem Vorjahr oder von Aggregatoren ohne abrufbare Primärquelle von heute oder den letzten 1–2 Tagen (Jahreswechsel), daher keine belastbare Ableitung.",
     "sources": []
+  },
+  {
+    "date": "2027-01-01",
+    "status": "keine_belastbaren_quellen",
+    "class": null,
+    "note": "Neujahrstag: Börsen und Statistikämter weitgehend geschlossen. Geprüft wurden Chinas NBS-PMI (abrufbar nur die November-Ausgabe), BMW-Auslieferungen/Zölle sowie Devisen und Zinsen; die Treffer waren älter als 1–2 Tage (Reuters-Devisenbericht vom 28.12.) und widersprüchlich bei Euro-Kurs und Zinserwartungen, daher keine belastbare Ableitung.",
+    "sources": []
   }
 ]
